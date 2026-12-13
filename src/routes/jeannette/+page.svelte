@@ -41,12 +41,12 @@
 	import jem018 from '#lib/images/jeannette/1964b.jpg?enhanced';
 	import jem019 from '#lib/images/jeannette/1964c.jpg?enhanced';
 	import jem020 from '#lib/images/jeannette/1964d.jpg?enhanced';
-	// import jem021 from '#lib/images/jeannette/1964e.jpg?enhanced';
-	// import jem022 from '#lib/images/jeannette/1964f.jpg?enhanced';
-	// import jem023 from '#lib/images/jeannette/1964g.jpg?enhanced';
-	// import jem024 from '#lib/images/jeannette/1964h.jpg?enhanced';
+	import jem021 from '#lib/images/jeannette/1964e.jpg?enhanced';
+	import jem022 from '#lib/images/jeannette/1964f.jpg?enhanced';
+	import jem023 from '#lib/images/jeannette/1964g.jpg?enhanced';
+	import jem024 from '#lib/images/jeannette/1964h.jpg?enhanced';
 	// import jem025 from '#lib/images/jeannette/1964i.jpg?enhanced';
-	// import jem026 from '#lib/images/jeannette/1965ish.jpg?enhanced';
+	import jem026 from '#lib/images/jeannette/1965ish.jpg?enhanced';
 	// import jem027 from '#lib/images/jeannette/1966.jpg?enhanced';
 	// import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
 	// import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
@@ -102,7 +102,7 @@
 	// import jem079 from '#lib/images/jeannette/198008b.jpg?enhanced';
 	// import jem080 from '#lib/images/jeannette/198104Lanzarote.jpg?enhanced';
 	// import jem081 from '#lib/images/jeannette/198104LanzaroteB.jpg?enhanced';
-	// import jem082 from '#lib/images/jeannette/20241129_0002.jpg?enhanced';
+	import jem082 from '#lib/images/jeannette/20241129_0002.jpg?enhanced';
 	// import jem083 from '#lib/images/jeannette/20241129_0004.jpg?enhanced';
 	// import jem084 from '#lib/images/jeannette/20241129_0012.jpg?enhanced';
 	// import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
@@ -110,12 +110,12 @@
 	// import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
 	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
 	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
-	// import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
+	import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
 	// import jem091 from '#lib/images/jeannette/20241130_0017.jpg?enhanced';
 	import jem092 from '#lib/images/jeannette/20241130_0018.jpg?enhanced';
-	// import jem093 from '#lib/images/jeannette/20241130_0019.jpg?enhanced';
+	import jem093 from '#lib/images/jeannette/20241130_0019.jpg?enhanced';
 	import jem094 from '#lib/images/jeannette/20241130_0020.jpg?enhanced';
-	// import jem095 from '#lib/images/jeannette/20241130_0022_0001.jpg?enhanced';
+	import jem095 from '#lib/images/jeannette/20241130_0022_0001.jpg?enhanced';
 	import jem096 from '#lib/images/jeannette/20241130_0022.jpg?enhanced';
 	// import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
 	// import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
@@ -203,14 +203,14 @@
 			image: jem096,
 			caption: ' 1961?, Scarborough, Yorkshire.'
 		},
-		// {
-		// 	image: jem093,
-		// 	caption: 'Jeannette and Nicolas. 1961?, Scarborough, Yorkshire.'
-		// },
-		// {
-		// 	image: jem090,
-		// 	caption: 'Jeannette and Nicolas: A day out on the moors. 1960, Yorkshire.'
-		// },
+		{
+			image: jem093,
+			caption: 'Jeannette and Nicolas. 1961?, Scarborough, Yorkshire.'
+		},
+		{
+			image: jem090,
+			caption: 'Jeannette and Nicolas: A day out on the moors. 1960, Yorkshire.'
+		},
 		{
 			image: jem014,
 			caption: 'Jeannette at the Clock Tower. 1960, Berne, Switzerland'
@@ -219,14 +219,14 @@
 			image: jem015,
 			caption: 'Jeannette with schoolfriends. 1960, Berne, Switzerland'
 		},
-		// {
-		// 	image: jem082,
-		// 	caption: 'The kids partying hard. 1963?, London'
-		// },
-		// {
-		// 	image: jem095,
-		// 	caption: 'A Sunday stroll up in Greenwich Park. 1963?, London.'
-		// },
+		{
+			image: jem082,
+			caption: 'The kids partying hard. 1963?, London'
+		},
+		{
+			image: jem095,
+			caption: 'A Sunday stroll up in Greenwich Park. 1963?, London.'
+		},
 		{
 			image: jem016,
 			caption: 'Nicolas, David, Chris, Margaret and Frank. 1964, London.'
@@ -243,36 +243,36 @@
 			image: jem019,
 			caption: 'Frank, outside number 82. 1964, Ashburnham Grove, Greenwich, London.'
 		},
-		// {
-		// 	image: jem024,
-		// 	caption: 'On the ferry from Dover to Ostend. 1964.'
-		// },
+		{
+			image: jem024,
+			caption: 'On the ferry from Dover to Ostend. 1964.'
+		},
 		{
 			image: jem020,
 			caption:
 				"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. <br/>Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
 		}
-		// {
-		// 	image: jem021,
-		// 	caption: '1964, Berne, Switzerland.'
-		// },
-		// {
-		// 	image: jem022,
-		// 	caption: '1964, Berne, Switzerland.'
-		// },
-		// {
-		// 	image: jem023,
-		// 	caption: "Jeannette's parents, Jeannette, Chris, Nicolas and David. 1964, Berne, Switzerland"
-		// },
-		// {
-		// 	image: jem025,
-		// 	caption: '1964, Berne, Switzerland'
-		// },
-		// {
-		// 	image: jem026,
-		// 	caption:
-		// 		'Jeannette, in the back garden. <br/>1965 or thereabouts, Ashburnham Grove, Greenwich, London.'
-		// },
+		{
+			image: jem021,
+			caption: '1964, Berne, Switzerland.'
+		},
+		{
+			image: jem022,
+			caption: '1964, Berne, Switzerland.'
+		},
+		{
+			image: jem023,
+			caption: "Jeannette's parents, Jeannette, Chris, Nicolas and David. 1964, Berne, Switzerland"
+		},
+		{
+			image: jem025,
+			caption: '1964, Berne, Switzerland'
+		},
+		{
+			image: jem026,
+			caption:
+				'Jeannette, in the back garden. <br/>1965 or thereabouts, Ashburnham Grove, Greenwich, London.'
+		},
 		// {
 		// 	image: jem027,
 		// 	caption: 'Jeannette and Nicolas on some now-forgotten family holiday in England. 1966.'
@@ -602,15 +602,15 @@
 	} */
 
 	.thumbnail {
-		min-width: 250px;
+		/* min-width: 200px; */
 		text-align: center;
-		width: 15%;
+		width: 15vw;
+		border: 1px solid red;
 
 		enhanced\:img {
 			border: 1px solid black;
 			box-shadow: 0 0 0.5em 0.15em grey;
 			height: auto;
-
 			width: 100%;
 		}
 	}
