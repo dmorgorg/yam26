@@ -108,15 +108,15 @@
 	// import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
 	// import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
 	// import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
-	// import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
-	// import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
+	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
+	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
 	// import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
 	// import jem091 from '#lib/images/jeannette/20241130_0017.jpg?enhanced';
-	// import jem092 from '#lib/images/jeannette/20241130_0018.jpg?enhanced';
+	import jem092 from '#lib/images/jeannette/20241130_0018.jpg?enhanced';
 	// import jem093 from '#lib/images/jeannette/20241130_0019.jpg?enhanced';
-	// import jem094 from '#lib/images/jeannette/20241130_0020.jpg?enhanced';
+	import jem094 from '#lib/images/jeannette/20241130_0020.jpg?enhanced';
 	// import jem095 from '#lib/images/jeannette/20241130_0022_0001.jpg?enhanced';
-	// import jem096 from '#lib/images/jeannette/20241130_0022.jpg?enhanced';
+	import jem096 from '#lib/images/jeannette/20241130_0022.jpg?enhanced';
 	// import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
 	// import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
 	// import jem099 from '#lib/images/jeannette/20241201_001.jpg?enhanced';
@@ -162,10 +162,10 @@
 			image: jem005,
 			caption: 'David in 1953. Austhorpe, Leeds, Yorkshire.'
 		},
-		// {
-		// 	image: jem088,
-		// 	caption: 'David: always such a happy child. 1954, Leeds, Yorkshire.'
-		// },
+		{
+			image: jem088,
+			caption: 'David: always such a happy child. 1954, Leeds, Yorkshire.'
+		},
 		{
 			image: jem009,
 			caption: 'With father-in-law Harry and sister-in-law Edna. 1954, Leeds, Yorkshire.'
@@ -187,22 +187,22 @@
 			caption:
 				'David (holding Nicolas), Christian and Daddy (Francis/Frank)<br/> in 1958. Austhorpe, Leeds, Yorkshire.'
 		},
-		// {
-		// 	image: jem092,
-		// 	caption: 'Our Heinkel, the bubble car. 1959, Yorkshire.'
-		// },
-		// {
-		// 	image: jem094,
-		// 	caption: 'Our Heinkel, the bubble car. 1959, Yorkshire.'
-		// },
-		// {
-		// 	image: jem089,
-		// 	caption: 'A day trip to the seaside. 1961?, Scarborough, Yorkshire.'
-		// },
-		// {
-		// 	image: jem096,
-		// 	caption: ' 1961?, Scarborough, Yorkshire.'
-		// },
+		{
+			image: jem092,
+			caption: 'Our Heinkel, the bubble car. 1959, Yorkshire.'
+		},
+		{
+			image: jem094,
+			caption: 'Our Heinkel, the bubble car. 1959, Yorkshire.'
+		},
+		{
+			image: jem089,
+			caption: 'A day trip to the seaside. 1961?, Scarborough, Yorkshire.'
+		},
+		{
+			image: jem096,
+			caption: ' 1961?, Scarborough, Yorkshire.'
+		},
 		// {
 		// 	image: jem093,
 		// 	caption: 'Jeannette and Nicolas. 1961?, Scarborough, Yorkshire.'
