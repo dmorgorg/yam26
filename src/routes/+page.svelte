@@ -5,7 +5,7 @@
 	// import homeBird from '#lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
 	// // import homeJeannette from '#lib/images/jeannette/1960.jpg?enhanced';
 	// import homeBirdList from '#lib/images/birds/2026/10/2026-10-06-153504.jpg?enhanced';
-	// import rutaDeLaPlata from '#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg?enhanced';
+
 	// import warts from '#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg?enhanced';
 	import '#lib/styling/app.scss';
 </script>
