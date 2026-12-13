@@ -45,7 +45,7 @@
 	import jem022 from '#lib/images/jeannette/1964f.jpg?enhanced';
 	import jem023 from '#lib/images/jeannette/1964g.jpg?enhanced';
 	import jem024 from '#lib/images/jeannette/1964h.jpg?enhanced';
-	// import jem025 from '#lib/images/jeannette/1964i.jpg?enhanced';
+	import jem025 from '#lib/images/jeannette/1964i.jpg?enhanced';
 	import jem026 from '#lib/images/jeannette/1965ish.jpg?enhanced';
 	// import jem027 from '#lib/images/jeannette/1966.jpg?enhanced';
 	// import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
@@ -251,7 +251,7 @@
 			image: jem020,
 			caption:
 				"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. <br/>Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
-		}
+		},
 		{
 			image: jem021,
 			caption: '1964, Berne, Switzerland.'
@@ -272,7 +272,7 @@
 			image: jem026,
 			caption:
 				'Jeannette, in the back garden. <br/>1965 or thereabouts, Ashburnham Grove, Greenwich, London.'
-		},
+		}
 		// {
 		// 	image: jem027,
 		// 	caption: 'Jeannette and Nicolas on some now-forgotten family holiday in England. 1966.'
