@@ -23,14 +23,17 @@
 		<div class="home-page-links-container">
 			<a href="/birds">
 				<div class="photo-link">
-					<!-- <enhanced:img src={homeBird} alt="cedar waxwing" /> -->
+					<enhanced:img
+						src="#lib/images/birds/2026/07/2026-07-31-182041-PR.jpg"
+						alt="cedar waxwing"
+					/>
 					Birds...
 				</div>
 			</a>
 
 			<a href="/jeannette">
 				<div class="photo-link">
-					<!-- <enhanced:img src={homeJeannette} alt="jeannette in berne" /> -->
+					<enhanced:img src="#lib/images/jeannette/1960.jpg" alt="jeannette in berne" />
 					Jeannette Elisabeth Morgan (n&eacute;e&nbsp;Blanc) 14th&nbsp;July,&nbsp;1932&ndash;13th&nbsp;November,&nbsp;2024
 				</div>
 			</a>
@@ -38,7 +41,7 @@
 			<a href="/birdlist">
 				<div class="photo-link">
 					<!-- <div class="w-50"> -->
-					<!-- <enhanced:img src={homeBirdList} alt="partial bird list" /> -->
+					<enhanced:img src="#lib/images/birds/2026/10/2026-10-06-153504.jpg" alt="bird" />
 					My Bird-Photos List
 					<!-- </div> -->
 				</div>
@@ -46,7 +49,10 @@
 
 			<a href="/wallArt">
 				<div class="photo-link">
-					<!-- <enhanced:img src={warts} alt=" wall art" /> -->
+					<enhanced:img
+						src="#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg"
+						alt=" wall art"
+					/>
 					Wall Art
 				</div>
 			</a>
@@ -63,16 +69,6 @@
 <!-- </div> -->
 
 <style>
-	/* .outer {
-		background: white;
-		height: 100%;
-		margin: 0;
-		padding: 0;
-	} */
-
-	/* header {
-	} */
-
 	.container {
 		display: flex;
 		flex-direction: column;
@@ -106,7 +102,7 @@
 		.photo-link {
 			font-family: 'text';
 			text-align: center;
-			width: 20vw;
+			width: 15vw;
 		}
 	}
 
