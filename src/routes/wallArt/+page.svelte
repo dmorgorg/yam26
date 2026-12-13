@@ -26,31 +26,31 @@
 			// image: '/src/lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg',
 			...img('2024-05-02-125625.jpg'),
 			caption: 'Somewhere in South-East London (on my way to the train to the Portsmouth ferry)'
+		},
+		{
+			...img('2024-05-02-125643.jpg'),
+			caption: 'South-East London'
+		},
+		{
+			...img('2024-05-05-161813.jpg'),
+			caption: 'Oviedo, Asturias'
+		},
+		{
+			...img('2024-05-05-165729.jpg'),
+			caption: 'The Camino Primitivo starts in Oviedo'
+		},
+		{
+			...img('2024-05-12-133951.jpg'),
+			caption: 'By the train station in Villamanin (between Pola de Lena and Le&oacute;n).'
+		},
+		{
+			...img('2024-05-12-180010.jpg'),
+			caption: 'A bike shop on the outskirts of Le&oacute;n'
+		},
+		{
+			...img('2024-05-12-180351.jpg'),
+			caption: 'Another bike shop on the outskirts of Le&oacute;n'
 		}
-		// {
-		// 	...img('2024-05-02-125643.jpg'),
-		// 	caption: 'South-East London',
-		// },
-		// {
-		// 	...img('2024-05-05-161813.jpg'),
-		// 	caption: 'Oviedo, Asturias',
-		// },
-		// {
-		// 	...img('2024-05-05-165729.jpg'),
-		// 	caption: 'The Camino Primitivo starts in Oviedo',
-		// },
-		// {
-		// 	...img('2024-05-12-133951.jpg'),
-		// 	caption: 'By the train station in Villamanin (between Pola de Lena and Le&oacute;n).',
-		// },
-		// {
-		// 	...img('2024-05-12-180010.jpg'),
-		// 	caption: 'A bike shop on the outskirts of Le&oacute;n',
-		// },
-		// {
-		// 	...img('2024-05-12-180351.jpg'),
-		// 	caption: 'Another bike shop on the outskirts of Le&oacute;n',
-		// }
 	];
 </script>
 
