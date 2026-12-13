@@ -3,53 +3,52 @@
 	import ImageModal from '#lib/components/ImageModal.svelte';
 	import Spacer from '#lib/components/Spacer.svelte';
 	import '#lib/styling/app.scss';
+	import wallArt01 from '#lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
+	import wallArt02 from '#lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
+	import wallArt03 from '#lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
+	import wallArt04 from '#lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
+	import wallArt05 from '#lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
+	import wallArt06 from '#lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
+	import wallArt07 from '#lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
 
 	let title = 'Wall Art';
 	let imageModal = $state();
 
-	const modules = /** @type {Record<string, import('@sveltejs/enhanced-img').Picture>} */ (
-		import.meta.glob('/src/lib/images/2024SpainAndPortugal/*.jpg', {
-			eager: true,
-			query: { enhanced: true },
-			import: 'default'
-		})
-	);
-
-	/** @param {string} name */
-	const img = (name) => ({
-		image: modules[`/src/lib/images/2024SpainAndPortugal/${name}`],
-		filename: name
-	});
-
 	export const imagesArray = [
 		{
-			// image: '/src/lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg',
-			...img('2024-05-02-125625.jpg'),
-			caption: 'Somewhere in South-East London (on my way to the train to the Portsmouth ferry)'
+			image: wallArt01,
+			caption: 'Somewhere in South-East London (on my way to the train to the Portsmouth ferry)',
+			filename: '2024-05-02-125625.jpg'
 		},
 		{
-			...img('2024-05-02-125643.jpg'),
-			caption: 'South-East London'
+			image: wallArt02,
+			caption: 'South-East London',
+			filename: '2024-05-02-125643.jpg'
 		},
 		{
-			...img('2024-05-05-161813.jpg'),
-			caption: 'Oviedo, Asturias'
+			image: wallArt03,
+			caption: 'Oviedo',
+			filename: '2024-05-05-161813.jpg'
 		},
 		{
-			...img('2024-05-05-165729.jpg'),
-			caption: 'The Camino Primitivo starts in Oviedo'
+			image: wallArt04,
+			caption: 'The Camino Primitivo starts in Oviedo',
+			filename: '2024-05-05-165729.jpg'
 		},
 		{
-			...img('2024-05-12-133951.jpg'),
-			caption: 'By the train station in Villamanin (between Pola de Lena and Le&oacute;n).'
+			image: wallArt05,
+			caption: 'By the train station in Villamanin (between Pola de Lena and Le&oacute;n).',
+			filename: '2024-05-12-133951.jpg'
 		},
 		{
-			...img('2024-05-12-180010.jpg'),
-			caption: 'A bike shop on the outskirts of Le&oacute;n'
+			image: wallArt06,
+			caption: 'A bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180010.jpg'
 		},
 		{
-			...img('2024-05-12-180351.jpg'),
-			caption: 'Another bike shop on the outskirts of Le&oacute;n'
+			image: wallArt07,
+			caption: 'Another bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180351.jpg'
 		}
 	];
 </script>
@@ -89,9 +88,9 @@
 	} */
 
 	.thumbnail {
-		min-width: 250px;
+		min-width: 200px;
 		text-align: center;
-		width: 15%;
+		width: 15vw;
 
 		enhanced\:img {
 			border: 1px solid black;

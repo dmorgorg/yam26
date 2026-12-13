@@ -101,8 +101,9 @@
 
 		.photo-link {
 			font-family: 'text';
+			font-size: 70%;
 			text-align: center;
-			width: 15vw;
+			width: 14vw;
 		}
 	}
 
