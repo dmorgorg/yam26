@@ -52,7 +52,7 @@
 			</a>
 			<a href="/2024SpainAndPortugal">
 				<div class="photo-link">
-					<!-- <enhanced:img src={rutaDeLaPlata} alt="partial bird list" /> -->
+					<enhanced:img src="#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg" alt="spain" />
 					2024 Spain and Portugal
 				</div>
 			</a>
