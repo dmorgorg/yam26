@@ -14,6 +14,9 @@
 	let previousButton = $state();
 	let nextButton = $state();
 	const slideDistance = 110;
+	/** @type {{ x: number, y: number, pointerId: number } | undefined} */
+	let touchStart;
+	let swipeHandled = false;
 
 	// @ts-ignore
 	export function open(index) {
@@ -32,6 +35,29 @@
 	function changeImage(direction) {
 		slideDirection = direction;
 		selectedIndex = (selectedIndex + direction + imagesArray.length) % imagesArray.length;
+	}
+
+	/** @param {PointerEvent} event */
+	function handlePointerDown(event) {
+		swipeHandled = false;
+		touchStart =
+			event.pointerType === 'touch' && imagesArray.length > 1
+				? { x: event.clientX, y: event.clientY, pointerId: event.pointerId }
+				: undefined;
+	}
+
+	/** @param {PointerEvent} event */
+	function handlePointerUp(event) {
+		if (!touchStart || event.pointerId !== touchStart.pointerId) return;
+
+		const deltaX = event.clientX - touchStart.x;
+		const deltaY = event.clientY - touchStart.y;
+		touchStart = undefined;
+
+		if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+
+		swipeHandled = true;
+		changeImage(deltaX < 0 ? 1 : -1);
 	}
 
 	// @ts-ignore
@@ -108,7 +134,16 @@
 						<button
 							class="preview"
 							aria-label="Close photograph"
-							onclick={() => (previewVisible = false)}
+							onpointerdown={handlePointerDown}
+							onpointerup={handlePointerUp}
+							onpointercancel={() => (touchStart = undefined)}
+							onclick={() => {
+								if (swipeHandled) {
+									swipeHandled = false;
+									return;
+								}
+								previewVisible = false;
+							}}
 							in:fly={{ x: `${slideDirection * slideDistance}%`, opacity: 1, duration: 1000 }}
 							out:fly={{ x: `${-slideDirection * slideDistance}%`, opacity: 1, duration: 1000 }}
 						>
@@ -194,6 +229,7 @@
 		display: grid;
 		grid-template-rows: minmax(0, 1fr);
 		overflow: hidden;
+		touch-action: pan-y;
 	}
 
 	.image-count {
@@ -220,6 +256,7 @@
 		border: 0;
 		background: transparent;
 		cursor: zoom-out;
+		touch-action: pan-y;
 
 		enhanced\:img {
 			display: block;

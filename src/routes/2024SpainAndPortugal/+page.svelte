@@ -7,196 +7,147 @@
 	let title = 'The Ruta de la Plata, southwards';
 	let imageModal = $state();
 
-	import sp01 from '#lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
-	import sp02 from '#lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
-	import sp03 from '#lib/images/2024SpainAndPortugal/2024-05-03-152325.jpg?enhanced';
-	import sp04 from '#lib/images/2024SpainAndPortugal/2024-05-04-152522.jpg?enhanced';
-	import sp05 from '#lib/images/2024SpainAndPortugal/2024-05-05-160954.jpg?enhanced';
-	import sp06 from '#lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
-	import sp07 from '#lib/images/2024SpainAndPortugal/2024-05-05-163011.jpg?enhanced';
-	import sp08 from '#lib/images/2024SpainAndPortugal/2024-05-05-165540.jpg?enhanced';
-	import sp09 from '#lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
-	import sp10 from '#lib/images/2024SpainAndPortugal/2024-05-05-170326.jpg?enhanced';
-	import sp11 from '#lib/images/2024SpainAndPortugal/2024-05-07-125106.jpg?enhanced';
-	import sp12 from '#lib/images/2024SpainAndPortugal/2024-05-08-120238.jpg?enhanced';
-	import sp13 from '#lib/images/2024SpainAndPortugal/2024-05-08-130522.jpg?enhanced';
-	import sp14 from '#lib/images/2024SpainAndPortugal/2024-05-08-130538.jpg?enhanced';
-	import sp15 from '#lib/images/2024SpainAndPortugal/2024-05-08-144643.jpg?enhanced';
-	import sp16 from '#lib/images/2024SpainAndPortugal/2024-05-11-125619.jpg?enhanced';
-	import sp17 from '#lib/images/2024SpainAndPortugal/2024-05-11-151131.jpg?enhanced';
-	import sp18 from '#lib/images/2024SpainAndPortugal/2024-05-11-163745.jpg?enhanced';
-	import sp018 from '#lib/images/2024SpainAndPortugal/2024-05-11-165755.jpg?enhanced';
-	import sp19 from '#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg?enhanced';
-	import sp20 from '#lib/images/2024SpainAndPortugal/2024-05-11-181626.jpg?enhanced';
-	import sp21 from '#lib/images/2024SpainAndPortugal/2024-05-11-185737.jpg?enhanced';
-	import sp22 from '#lib/images/2024SpainAndPortugal/2024-05-12-085213.jpg?enhanced';
-	import sp23 from '#lib/images/2024SpainAndPortugal/2024-05-12-090315.jpg?enhanced';
-	import sp24 from '#lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
-	import sp25 from '#lib/images/2024SpainAndPortugal/2024-05-12-134752.jpg?enhanced';
-	import sp26 from '#lib/images/2024SpainAndPortugal/2024-05-12-153544.jpg?enhanced';
-	import sp27 from '#lib/images/2024SpainAndPortugal/2024-05-12-175945.jpg?enhanced';
-	import sp027 from '#lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
-	import sp28 from '#lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
-	import sp29 from '#lib/images/2024SpainAndPortugal/2024-05-14-121055.jpg?enhanced';
+	const modules = /** @type {Record<string, import('@sveltejs/enhanced-img').Picture>} */ (
+		import.meta.glob('/src/lib/images/2024SpainAndPortugal/*.jpg', {
+			eager: true,
+			query: { enhanced: true },
+			import: 'default'
+		})
+	);
+
+	/** @param {string} name */
+	const img = (name) => ({
+		image: modules[`/src/lib/images/2024SpainAndPortugal/${name}`],
+		filename: name
+	});
 
 	export const imagesArray = [
 		{
-			image: sp01,
-			caption: 'Somewhere in South-East London (on my ride to the train to the Portsmouth ferry)',
-			filename: '2024-05-02-125625.jpg'
+			...img('2024-05-02-125625.jpg'),
+			caption: 'Somewhere in South-East London (on my ride to the train to the Portsmouth ferry)'
 		},
 		{
-			image: sp02,
-			caption: 'South-East London',
-			filename: '2024-05-02-125643.jpg'
+			...img('2024-05-02-125643.jpg'),
+			caption: 'South-East London'
 		},
 		{
-			image: sp03,
-			caption: 'On the ferry from Portsmouth to Santander',
-			filename: '2024-05-03-152325.jpg'
+			...img('2024-05-03-152325.jpg'),
+			caption: 'On the ferry from Portsmouth to Santander'
 		},
 		{
-			image: sp04,
+			...img('2024-05-04-152522.jpg'),
 			caption:
-				'The narrow-gauge Fev&eacute; railway along the north coast is very bicycle-friendly. Santander to Oviedo.',
-			filename: '2024-05-04-152522.jpg'
+				'The narrow-gauge Fev&eacute; railway along the north coast is very bicycle-friendly. Santander to Oviedo.'
 		},
 		{
-			image: sp05,
-			caption: 'Oviedo',
-			filename: '2024-05-05-165729.jpg'
+			...img('2024-05-05-160954.jpg'),
+			caption: 'Oviedo'
 		},
 		{
-			image: sp06,
-			caption: 'Oviedo',
-			filename: '2024-05-05-161813.jpg'
+			...img('2024-05-05-161813.jpg'),
+			caption: 'Oviedo'
 		},
 		{
-			image: sp07,
-			caption: 'Umbrellas appear to be standard equipment!',
-			filename: '2024-05-05-163011.jpg'
+			...img('2024-05-05-163011.jpg'),
+			caption: 'Umbrellas appear to be standard equipment!'
 		},
 		{
-			image: sp08,
-			caption: 'Oviedo',
-			filename: '2024-05-05-165540.jpg'
+			...img('2024-05-05-165540.jpg'),
+			caption: 'Oviedo'
 		},
 		{
-			image: sp09,
-			caption: 'The Camino Primitivo starts in Oviedo',
-			filename: '2024-05-05-165729.jpg'
+			...img('2024-05-05-165729.jpg'),
+			caption: 'The Camino Primitivo starts in Oviedo'
 		},
 		{
-			image: sp10,
-			caption: 'Oviedo',
-			filename: '2024-05-05-170326.jpg'
+			...img('2024-05-05-170326.jpg'),
+			caption: 'Oviedo'
 		},
 		{
-			image: sp11,
-			caption: 'Oviedo',
-			filename: '2024-05-07-125106.jpg'
+			...img('2024-05-07-125106.jpg'),
+			caption: 'Oviedo'
 		},
 		{
-			image: sp12,
-			caption: 'It gets hilly immediately south of Oviedo',
-			filename: '2024-05-08-120238.jpg'
+			...img('2024-05-08-120238.jpg'),
+			caption: 'It gets hilly immediately south of Oviedo'
 		},
 		{
-			image: sp13,
-			caption: 'Beautiful countryside.',
-			filename: '2024-05-08-130522.jpg'
+			...img('2024-05-08-130522.jpg'),
+			caption: 'Beautiful countryside.'
 		},
 		{
-			image: sp14,
-			caption: 'Quiet lanes and not too hot. Quite magical.',
-			filename: '2024-05-08-44643.jpg'
+			...img('2024-05-08-130538.jpg'),
+			caption: 'Quiet lanes and not too hot. Quite magical.'
 		},
 		{
-			image: sp15,
-			caption: 'These are the Cantabrian mountains.',
-			filename: '2024-05-08-144643.jpg'
+			...img('2024-05-08-144643.jpg'),
+			caption: 'These are the Cantabrian mountains.'
 		},
 		{
-			image: sp16,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
-			filename: '2024-05-11-125619.jpg'
+			...img('2024-05-11-125619.jpg'),
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.'
 		},
 
 		{
-			image: sp17,
-			caption: 'But rewarding views approaching the pass.',
-			filename: '2024-05-11-151131.jpg'
+			...img('2024-05-11-151131.jpg'),
+			caption: 'But rewarding views approaching the pass.'
 		},
 		{
-			image: sp18,
-			caption: "There's even a skihill up here.",
-			filename: '2024-05-11-163745.jpg'
+			...img('2024-05-11-163745.jpg'),
+			caption: "There's even a skihill up here."
 		},
 		{
-			image: sp018,
-			caption: 'Weak legs and a heavy bike: There was a lot of pushing the bike on this day.',
-			filename: '2024-05-11-165755.jpg'
+			...img('2024-05-11-165755.jpg'),
+			caption: 'Weak legs and a heavy bike: There was a lot of pushing the bike on this day.'
 		},
 		{
-			image: sp19,
-			caption: 'A rest at the pass.',
-			filename: '2024-05-11-180051.jpg'
+			...img('2024-05-11-180051.jpg'),
+			caption: 'A rest at the pass.'
 		},
 		{
-			image: sp20,
-			caption: 'Gentle downhill with better weather, over the mountains and into the rain shadow.',
-			filename: '2024-05-11-181626.jpg'
+			...img('2024-05-11-181626.jpg'),
+			caption: 'Gentle downhill with better weather, over the mountains and into the rain shadow.'
 		},
 		{
-			image: sp21,
-			caption: 'Plenty to keep rock-climbers occupied.',
-			filename: '2024-05-11-185737.jpg'
+			...img('2024-05-11-185737.jpg'),
+			caption: 'Plenty to keep rock-climbers occupied.'
 		},
 		{
-			image: sp22,
-			caption: 'Villamanin, where a youth hostel provided inexpensive accommodation.',
-			filename: '2024-05-12-085213.jpg'
+			...img('2024-05-12-085213.jpg'),
+			caption: 'Villamanin, where a youth hostel provided inexpensive accommodation.'
 		},
 		{
-			image: sp23,
-			caption: 'Villamanin.',
-			filename: '2024-05-12-133951.jpg'
+			...img('2024-05-12-090315.jpg'),
+			caption: 'Villamanin.'
 		},
 		{
-			image: sp24,
-			caption: 'Villamanin.',
-			filename: '2024-05-12-133951.jpg'
+			...img('2024-05-12-133951.jpg'),
+			caption: 'Villamanin.'
 		},
 		{
-			image: sp25,
-			caption: 'The railway station, Villamanin. One train stops here everyday',
-			filename: '2024-05-12-134752.jpg'
+			...img('2024-05-12-134752.jpg'),
+			caption: 'The railway station, Villamanin. One train stops here everyday'
 		},
 		{
-			image: sp26,
-			caption: 'An easy day down to Le&oacute;n, worthy of few stops to enjoy the surroundings',
-			filename: '2024-05-12-153544.jpg'
+			...img('2024-05-12-153544.jpg'),
+			caption: 'An easy day down to Le&oacute;n, worthy of few stops to enjoy the surroundings'
 		},
 		{
-			image: sp27,
-			caption: 'A bike shop on the outskirts of Le&oacute;n',
-			filename: '2024-05-12-180010.jpg'
+			...img('2024-05-12-175945.jpg'),
+			caption: 'A bike shop on the outskirts of Le&oacute;n'
 		},
 		{
-			image: sp027,
-			caption: 'Bike shop detail',
-			filename: '2024-05-12-180010.jpg'
+			...img('2024-05-12-180010.jpg'),
+			caption: 'Bike shop detail'
 		},
 		{
-			image: sp28,
-			caption: 'Another bike shop on the outskirts of Le&oacute;n',
-			filename: '2024-05-12-180351.jpg'
+			...img('2024-05-12-180351.jpg'),
+			caption: 'Another bike shop on the outskirts of Le&oacute;n'
 		},
 		{
-			image: sp29,
+			...img('2024-05-14-121055.jpg'),
 			caption:
-				'Le&oacute;n, with the camino route marked in shells, and the cathedral in the background',
-			filename: '2024-05-14-121055.jpg'
+				'Le&oacute;n, with the camino route marked in shells, and the cathedral in the background'
 		}
 	];
 </script>
