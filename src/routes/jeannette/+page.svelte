@@ -47,26 +47,26 @@
 	import jem024 from '#lib/images/jeannette/1964h.jpg?enhanced';
 	import jem025 from '#lib/images/jeannette/1964i.jpg?enhanced';
 	import jem026 from '#lib/images/jeannette/1965ish.jpg?enhanced';
-	// import jem027 from '#lib/images/jeannette/1966.jpg?enhanced';
-	// import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
-	// import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
-	// import jem030 from '#lib/images/jeannette/1980passport.jpg?enhanced';
-	// import jem031 from '#lib/images/jeannette/1990ish.jpg?enhanced';
-	// import jem032 from '#lib/images/jeannette/1993.jpg?enhanced';
-	// import jem033 from '#lib/images/jeannette/1993b.jpg?enhanced';
-	// import jem034 from '#lib/images/jeannette/1993bc.jpg?enhanced';
-	// import jem035 from '#lib/images/jeannette/1993c.jpg?enhanced';
-	// import jem036 from '#lib/images/jeannette/1993d.jpg?enhanced';
-	// import jem037 from '#lib/images/jeannette/1993e.jpg?enhanced';
-	// import jem038 from '#lib/images/jeannette/1995ish.jpg?enhanced';
-	// import jem039 from '#lib/images/jeannette/1997.jpg?enhanced';
-	// import jem040 from '#lib/images/jeannette/1998ish.jpg?enhanced';
-	// import jem041 from '#lib/images/jeannette/2000ish.jpg?enhanced';
-	// import jem042 from '#lib/images/jeannette/2000ishB.jpg?enhanced';
-	// import jem043 from '#lib/images/jeannette/2000ishC.jpg?enhanced';
-	// import jem044 from '#lib/images/jeannette/2008-07-01-170627.jpg?enhanced';
-	// import jem045 from '#lib/images/jeannette/2008-07-12-141040.jpg?enhanced';
-	// import jem046 from '#lib/images/jeannette/2008-07-14-182542.jpg?enhanced';
+	import jem027 from '#lib/images/jeannette/1966.jpg?enhanced';
+	import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
+	import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
+	import jem030 from '#lib/images/jeannette/1980passport.jpg?enhanced';
+	import jem031 from '#lib/images/jeannette/1990ish.jpg?enhanced';
+	import jem032 from '#lib/images/jeannette/1993.jpg?enhanced';
+	import jem033 from '#lib/images/jeannette/1993b.jpg?enhanced';
+	import jem034 from '#lib/images/jeannette/1993bc.jpg?enhanced';
+	import jem035 from '#lib/images/jeannette/1993c.jpg?enhanced';
+	import jem036 from '#lib/images/jeannette/1993d.jpg?enhanced';
+	import jem037 from '#lib/images/jeannette/1993e.jpg?enhanced';
+	import jem038 from '#lib/images/jeannette/1995ish.jpg?enhanced';
+	import jem039 from '#lib/images/jeannette/1997.jpg?enhanced';
+	import jem040 from '#lib/images/jeannette/1998ish.jpg?enhanced';
+	import jem041 from '#lib/images/jeannette/2000ish.jpg?enhanced';
+	import jem042 from '#lib/images/jeannette/2000ishB.jpg?enhanced';
+	import jem043 from '#lib/images/jeannette/2000ishC.jpg?enhanced';
+	import jem044 from '#lib/images/jeannette/2008-07-01-170627.jpg?enhanced';
+	import jem045 from '#lib/images/jeannette/2008-07-12-141040.jpg?enhanced';
+	import jem046 from '#lib/images/jeannette/2008-07-14-182542.jpg?enhanced';
 	// import jem047 from '#lib/images/jeannette/2008-07-14-183301.jpg?enhanced';
 	// import jem048 from '#lib/images/jeannette/2009-07-12-133136.jpg?enhanced';
 	// import jem049 from '#lib/images/jeannette/2009-07-12-133702.jpg?enhanced';
@@ -250,7 +250,7 @@
 		{
 			image: jem020,
 			caption:
-				"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. <br/>Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
+				"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
 		},
 		{
 			image: jem021,
@@ -571,7 +571,7 @@
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
-	<main>
+	<main class="album-page">
 		{#each imagesArray as img, index}
 			<div class="thumbnail">
 				<button
@@ -597,29 +597,18 @@
 <ImageModal bind:this={imageModal} {imagesArray} {title} />
 
 <style>
-	/* .container {
-		font-family: text;
-	} */
-
-	.thumbnail {
-		/* min-width: 200px; */
-		text-align: center;
-		width: 15vw;
-		border: 1px solid red;
-
-		enhanced\:img {
-			border: 1px solid black;
-			box-shadow: 0 0 0.5em 0.15em grey;
-			height: auto;
-			width: 100%;
-		}
+	enhanced\:img {
+		border: 1px solid black;
+		box-shadow: 0 0 0.5em 0.15em grey;
+		height: auto;
+		width: 100%;
 	}
 
-	.thumbnail-button {
+	/* .thumbnail-button {
 		width: 100%;
 		padding: 0;
 		border: 0;
 		background: transparent;
 		cursor: zoom-in;
-	}
+	} */
 </style>
