@@ -68,25 +68,25 @@
 	// import jem045 from '#lib/images/jeannette/2008-07-12-141040.jpg?enhanced';
 	// import jem046 from '#lib/images/jeannette/2008-07-14-182542.jpg?enhanced';
 	// import jem047 from '#lib/images/jeannette/2008-07-14-183301.jpg?enhanced';
-	// import jem048 from '#lib/images/jeannette/2009-07-12-133136.jpg?enhanced';
-	// import jem049 from '#lib/images/jeannette/2009-07-12-133702.jpg?enhanced';
-	// import jem050 from '#lib/images/jeannette/2009-07-12-182816.jpg?enhanced';
-	// import jem051 from '#lib/images/jeannette/2009-07-14-183508.jpg?enhanced';
-	// import jem052 from '#lib/images/jeannette/2011-05-21-004152.jpg?enhanced';
-	// import jem053 from '#lib/images/jeannette/2011-05-21-004158.jpg?enhanced';
-	// import jem054 from '#lib/images/jeannette/2011-05-21-065343.jpg?enhanced';
-	// import jem055 from '#lib/images/jeannette/2011-06-29-183530.jpg?enhanced';
-	// import jem056 from '#lib/images/jeannette/2011-07-01-111748.jpg?enhanced';
-	// import jem057 from '#lib/images/jeannette/2011-07-01-210504.jpg?enhanced';
-	// import jem058 from '#lib/images/jeannette/2011-07-01-212210.jpg?enhanced';
-	// import jem059 from '#lib/images/jeannette/2011-07-10-174538.jpg?enhanced';
-	// import jem060 from '#lib/images/jeannette/2011-07-14-213122.jpg?enhanced';
-	// import jem061 from '#lib/images/jeannette/2011-07-16-163750.jpg?enhanced';
-	// import jem062 from '#lib/images/jeannette/2011-07-21-123606.jpg?enhanced';
-	// import jem063 from '#lib/images/jeannette/2011-07-27-191954.jpg?enhanced';
-	// import jem064 from '#lib/images/jeannette/2011-07-28-161713.jpg?enhanced';
-	// import jem065 from '#lib/images/jeannette/2011-07-28-164750.jpg?enhanced';
-	// import jem066 from '#lib/images/jeannette/2011-07-28-165513.jpg?enhanced';
+	import jem048 from '#lib/images/jeannette/2009-07-12-133136.jpg?enhanced';
+	import jem049 from '#lib/images/jeannette/2009-07-12-133702.jpg?enhanced';
+	import jem050 from '#lib/images/jeannette/2009-07-12-182816.jpg?enhanced';
+	import jem051 from '#lib/images/jeannette/2009-07-14-183508.jpg?enhanced';
+	import jem052 from '#lib/images/jeannette/2011-05-21-004152.jpg?enhanced';
+	import jem053 from '#lib/images/jeannette/2011-05-21-004158.jpg?enhanced';
+	import jem054 from '#lib/images/jeannette/2011-05-21-065343.jpg?enhanced';
+	import jem055 from '#lib/images/jeannette/2011-06-29-183530.jpg?enhanced';
+	import jem056 from '#lib/images/jeannette/2011-07-01-111748.jpg?enhanced';
+	import jem057 from '#lib/images/jeannette/2011-07-01-210504.jpg?enhanced';
+	import jem058 from '#lib/images/jeannette/2011-07-01-212210.jpg?enhanced';
+	import jem059 from '#lib/images/jeannette/2011-07-10-174538.jpg?enhanced';
+	import jem060 from '#lib/images/jeannette/2011-07-14-213122.jpg?enhanced';
+	import jem061 from '#lib/images/jeannette/2011-07-16-163750.jpg?enhanced';
+	import jem062 from '#lib/images/jeannette/2011-07-21-123606.jpg?enhanced';
+	import jem063 from '#lib/images/jeannette/2011-07-27-191954.jpg?enhanced';
+	import jem064 from '#lib/images/jeannette/2011-07-28-161713.jpg?enhanced';
+	import jem065 from '#lib/images/jeannette/2011-07-28-164750.jpg?enhanced';
+	import jem066 from '#lib/images/jeannette/2011-07-28-165513.jpg?enhanced';
 	// import jem067 from '#lib/images/jeannette/2011-11-18-045701.jpg?enhanced';
 	// import jem068 from '#lib/images/jeannette/2011-11-19-053635-exportFull-2.jpg?enhanced';
 	// import jem069 from '#lib/images/jeannette/2011-11-19-075250.jpg?enhanced';
@@ -125,7 +125,7 @@
 	import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
 	// import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
 	// import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
-	// import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
+	import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
 
 	/** @type {{ image: import('@sveltejs/enhanced-img').Picture, caption: string, filename?: string }[]} */
 	export const imagesArray = [
@@ -346,157 +346,157 @@
 		{
 			image: jem036,
 			caption: 'Jeannette at Delicate Arch in the Arches National Park. 1993, Utah, US'
-		}
-		// {
-		// 	image: jem032,
-		// 	caption:
-		// 		'A postcard to Frank, from El Paso, Texas, after Jeannette and Dave had driven down from Canada<br/> in winter. 1993, El Paso, Texas, US.'
-		// },
-		// {
-		// 	image: jem033,
-		// 	caption: 'Jeannette and Andrea, exploring a Texas ghost town. 1993, Texas, US.'
-		// },
-		// {
-		// 	image: jem037,
-		// 	caption: '1993, El Paso, Texas, US'
-		// },
-		// {
-		// 	image: jem038,
-		// 	caption:
-		// 		"Jeannette's brother Ren&eacute;, on their cross-Canada drive. <br/>1995, somewhere in central Canada."
-		// },
-		// {
-		// 	image: jem084,
-		// 	caption: 'Ren&eacute; and Jeannette. 1996? Switzerland'
-		// },
-		// {
-		// 	image: jem039,
-		// 	caption: 'Frank, Jeannette and Andrea. 1997'
-		// },
-		// {
-		// 	image: jem040,
-		// 	caption:
-		// 		"Back row: Joe, Edna, Ren&eacute;, Jeannette and Frank <br/> Front Row: Bev, Sabrina, Dave, Nicolas, Marc, Chris and Andrea.<br/>Gathered in Switzerland for Ren&eacute;'s 65th birthday. "
-		// },
-		// {
-		// 	image: jem085,
-		// 	caption:
-		// 		'Frank, Chris, Dave, Ren&eacute; and Gina. (Photo by Jeannette?) <br/>1985, Golden, British Columbia'
-		// },
-		// {
-		// 	image: jem086,
-		// 	caption: 'Nicolas, Andrea and Grandma. 1997?, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem041,
-		// 	caption: 'Jeannette and Ren&eacute; in Canada again. 2000?, Calgary, Alberta, Canada.'
-		// },
-		// {
-		// 	image: jem042,
-		// 	caption: 'Jeannette and Nicolas. 2000?, Calgary, Alberta, Canada.'
-		// },
-		// {
-		// 	image: jem043,
-		// 	caption: 'Jeannette and Nicolas. 2000?, Calgary, Alberta, Canada.'
-		// },
-		// {
-		// 	image: jem044,
-		// 	caption: 'In Canada, visiting Dave and Bev. 2008, Calgary.'
-		// },
-		// {
-		// 	image: jem045,
-		// 	caption: 'In Canada, visiting Dave and Bev. 2008, Calgary.'
-		// },
-		// {
-		// 	image: jem046,
-		// 	caption: 'Celebrating her 76th birthday in Canada. 2008, Calgary.'
-		// },
-		// {
-		// 	image: jem047,
-		// 	caption: 'On her 76th birthday in Canada. 2008, Calgary.'
-		// },
-		// {
-		// 	image: jem029,
-		// 	caption: 'In Canada, visiting the Calgary contingent. 2009 '
-		// },
-		// {
-		// 	image: jem048,
-		// 	caption: 'Going to an outdoor show in the badlands. 2009, Drumheller, Alberta, Canada '
-		// },
-		// {
-		// 	image: jem049,
-		// 	caption: 'July, 2009, Drumheller, Alberta, Canada '
-		// },
-		// {
-		// 	image: jem050,
-		// 	caption: 'July 2009, Drumheller, Alberta, Canada '
-		// },
-		// {
-		// 	image: jem051,
-		// 	caption: 'Happy 77th, Mum! July 2009, Calgary, Alberta, Canada '
-		// },
-		// {
-		// 	image: jem052,
-		// 	caption: 'Ashburnham Grove. May 2011, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem053,
-		// 	caption: 'Ashburnham Grove. May 2011, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem054,
-		// 	caption: "With Frank, at his senior's home. May 2011, Lewisham, London."
-		// },
-		// {
-		// 	image: jem055,
-		// 	caption: "Attending one of Nicolas\' soccer games. June 2011, Calgary, Canada."
-		// },
-		// {
-		// 	image: jem064,
-		// 	caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
-		// },
-		// {
-		// 	image: jem065,
-		// 	caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
-		// },
-		// {
-		// 	image: jem066,
-		// 	caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
-		// },
-		// {
-		// 	image: jem056,
-		// 	caption: 'Jeannette took a tumble and needed some treatment. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem057,
-		// 	caption: 'Jeannette. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem058,
-		// 	caption: 'Jeannette. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem059,
-		// 	caption: 'Jeannette. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem060,
-		// 	caption: 'Jeannette at 79 years young. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem061,
-		// 	caption:
-		// 		'A complication from her ankle injury, involving an errant blood clot, required a hospital stay. <br/>July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem062,
-		// 	caption: 'Jeannette and Bev. July 2011, Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem063,
-		// 	caption:
-		// 		'Jeannette heading home from her eventful, and unfortunately last, Canada trip. <br/>July 2011, Calgary, Canada.'
-		// },
+		},
+		{
+			image: jem032,
+			caption:
+				'A postcard to Frank, from El Paso, Texas, after Jeannette and Dave had driven down from Canada<br/> in winter. 1993, El Paso, Texas, US.'
+		},
+		{
+			image: jem033,
+			caption: 'Jeannette and Andrea, exploring a Texas ghost town. 1993, Texas, US.'
+		},
+		{
+			image: jem037,
+			caption: '1993, El Paso, Texas, US'
+		},
+		{
+			image: jem038,
+			caption:
+				"Jeannette's brother Ren&eacute;, on their cross-Canada drive. <br/>1995, somewhere in central Canada."
+		},
+		{
+			image: jem084,
+			caption: 'Ren&eacute; and Jeannette. 1996? Switzerland'
+		},
+		{
+			image: jem039,
+			caption: 'Frank, Jeannette and Andrea. 1997'
+		},
+		{
+			image: jem040,
+			caption:
+				"Back row: Joe, Edna, Ren&eacute;, Jeannette and Frank <br/> Front Row: Bev, Sabrina, Dave, Nicolas, Marc, Chris and Andrea.<br/>Gathered in Switzerland for Ren&eacute;'s 65th birthday. "
+		},
+		{
+			image: jem085,
+			caption:
+				'Frank, Chris, Dave, Ren&eacute; and Gina. (Photo by Jeannette?) <br/>1985, Golden, British Columbia'
+		},
+		{
+			image: jem086,
+			caption: 'Nicolas, Andrea and Grandma. 1997?, Calgary, Canada.'
+		},
+		{
+			image: jem041,
+			caption: 'Jeannette and Ren&eacute; in Canada again. 2000?, Calgary, Alberta, Canada.'
+		},
+		{
+			image: jem042,
+			caption: 'Jeannette and Nicolas. 2000?, Calgary, Alberta, Canada.'
+		},
+		{
+			image: jem043,
+			caption: 'Jeannette and Nicolas. 2000?, Calgary, Alberta, Canada.'
+		},
+		{
+			image: jem044,
+			caption: 'In Canada, visiting Dave and Bev. 2008, Calgary.'
+		},
+		{
+			image: jem045,
+			caption: 'In Canada, visiting Dave and Bev. 2008, Calgary.'
+		},
+		{
+			image: jem046,
+			caption: 'Celebrating her 76th birthday in Canada. 2008, Calgary.'
+		},
+		{
+			image: jem047,
+			caption: 'On her 76th birthday in Canada. 2008, Calgary.'
+		},
+		{
+			image: jem029,
+			caption: 'In Canada, visiting the Calgary contingent. 2009 '
+		},
+		{
+			image: jem048,
+			caption: 'Going to an outdoor show in the badlands. 2009, Drumheller, Alberta, Canada '
+		},
+		{
+			image: jem049,
+			caption: 'July, 2009, Drumheller, Alberta, Canada '
+		},
+		{
+			image: jem050,
+			caption: 'July 2009, Drumheller, Alberta, Canada '
+		},
+		{
+			image: jem051,
+			caption: 'Happy 77th, Mum! July 2009, Calgary, Alberta, Canada '
+		},
+		{
+			image: jem052,
+			caption: 'Ashburnham Grove. May 2011, Greenwich, London.'
+		},
+		{
+			image: jem053,
+			caption: 'Ashburnham Grove. May 2011, Greenwich, London.'
+		},
+		{
+			image: jem054,
+			caption: "With Frank, at his senior's home. May 2011, Lewisham, London."
+		},
+		{
+			image: jem055,
+			caption: "Attending one of Nicolas\' soccer games. June 2011, Calgary, Canada."
+		},
+		{
+			image: jem064,
+			caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
+		},
+		{
+			image: jem065,
+			caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
+		},
+		{
+			image: jem066,
+			caption: 'A picnic at Two Jack Lake. July 2011, Banff, Canada.'
+		},
+		{
+			image: jem056,
+			caption: 'Jeannette took a tumble and needed some treatment. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem057,
+			caption: 'Jeannette. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem058,
+			caption: 'Jeannette. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem059,
+			caption: 'Jeannette. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem060,
+			caption: 'Jeannette at 79 years young. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem061,
+			caption:
+				'A complication from her ankle injury, involving an errant blood clot, required a hospital stay. <br/>July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem062,
+			caption: 'Jeannette and Bev. July 2011, Calgary, Canada.'
+		},
+		{
+			image: jem063,
+			caption:
+				'Jeannette heading home from her eventful, and unfortunately last, Canada trip. <br/>July 2011, Calgary, Canada.'
+		},
 		// {
 		// 	image: jem067,
 		// 	caption: "Frank's funeral. November 2011, Leeds, Yorkshire."
@@ -558,10 +558,10 @@
 		// 	image: jem104,
 		// 	caption: ''
 		// },
-		// {
-		// 	image: jem105,
-		// 	caption: ''
-		// }
+		{
+			image: jem105,
+			caption: ''
+		}
 	];
 </script>
 
