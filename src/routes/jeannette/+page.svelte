@@ -48,10 +48,10 @@
 	import jem025 from '#lib/images/jeannette/1964i.jpg?enhanced';
 	import jem026 from '#lib/images/jeannette/1965ish.jpg?enhanced';
 	import jem027 from '#lib/images/jeannette/1966.jpg?enhanced';
-	// import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
-	// import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
-	// import jem030 from '#lib/images/jeannette/1980passport.jpg?enhanced';
-	// import jem031 from '#lib/images/jeannette/1990ish.jpg?enhanced';
+	import jem028 from '#lib/images/jeannette/1966a.jpg?enhanced';
+	import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
+	import jem030 from '#lib/images/jeannette/1980passport.jpg?enhanced';
+	import jem031 from '#lib/images/jeannette/1990ish.jpg?enhanced';
 	// import jem032 from '#lib/images/jeannette/1993.jpg?enhanced';
 	// import jem033 from '#lib/images/jeannette/1993b.jpg?enhanced';
 	// import jem034 from '#lib/images/jeannette/1993bc.jpg?enhanced';
