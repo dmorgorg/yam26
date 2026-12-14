@@ -7,20 +7,6 @@
 	let title = 'Jeannette Elisabeth Morgan/Blanc';
 	let imageModal = $state();
 
-	// const modules = /** @type {Record<string, import('@sveltejs/enhanced-img').Picture>} */ (
-	// 	import.meta.glob('/src/lib/images/jeannette/*.jpg', {
-	// 		eager: true,
-	// 		query: { enhanced: true },
-	// 		import: 'default'
-	// 	})
-	// );
-
-	// /** @param {string} name */
-	// const img = (name) => ({
-	// 	image: modules[`/src/lib/images/jeannette/${name}`],
-	// 	filename: name
-	// });
-
 	import jem001 from '#lib/images/jeannette/1948ish.jpg?enhanced';
 	import jem002 from '#lib/images/jeannette/1950registration.jpg?enhanced';
 	import jem003 from '#lib/images/jeannette/1952.jpg?enhanced';
@@ -87,18 +73,18 @@
 	import jem064 from '#lib/images/jeannette/2011-07-28-161713.jpg?enhanced';
 	import jem065 from '#lib/images/jeannette/2011-07-28-164750.jpg?enhanced';
 	import jem066 from '#lib/images/jeannette/2011-07-28-165513.jpg?enhanced';
-	// import jem067 from '#lib/images/jeannette/2011-11-18-045701.jpg?enhanced';
-	// import jem068 from '#lib/images/jeannette/2011-11-19-053635-exportFull-2.jpg?enhanced';
-	// import jem069 from '#lib/images/jeannette/2011-11-19-075250.jpg?enhanced';
-	// import jem070 from '#lib/images/jeannette/2012-07-14-115014.jpg?enhanced';
-	// import jem071 from '#lib/images/jeannette/2012-07-14-122810.jpg?enhanced';
-	// import jem072 from '#lib/images/jeannette/2012-07-29-063809.jpg?enhanced';
-	// import jem073 from '#lib/images/jeannette/2012-07-29-085157.jpg?enhanced';
-	// import jem074 from '#lib/images/jeannette/2012-07-29-085412.jpg?enhanced';
-	// import jem075 from '#lib/images/jeannette/2012-07-29-210330.jpg?enhanced';
-	// import jem076 from '#lib/images/jeannette/2012-07-29-222304.jpg?enhanced';
-	// import jem077 from '#lib/images/jeannette/2012-08-26-195052.jpg?enhanced';
-	// import jem078 from '#lib/images/jeannette/2012-08-26-221351.jpg?enhanced';
+	import jem067 from '#lib/images/jeannette/2011-11-18-045701.jpg?enhanced';
+	import jem068 from '#lib/images/jeannette/2011-11-19-053635-exportFull-2.jpg?enhanced';
+	import jem069 from '#lib/images/jeannette/2011-11-19-075250.jpg?enhanced';
+	import jem070 from '#lib/images/jeannette/2012-07-14-115014.jpg?enhanced';
+	import jem071 from '#lib/images/jeannette/2012-07-14-122810.jpg?enhanced';
+	import jem072 from '#lib/images/jeannette/2012-07-29-063809.jpg?enhanced';
+	import jem073 from '#lib/images/jeannette/2012-07-29-085157.jpg?enhanced';
+	import jem074 from '#lib/images/jeannette/2012-07-29-085412.jpg?enhanced';
+	import jem075 from '#lib/images/jeannette/2012-07-29-210330.jpg?enhanced';
+	import jem076 from '#lib/images/jeannette/2012-07-29-222304.jpg?enhanced';
+	import jem077 from '#lib/images/jeannette/2012-08-26-195052.jpg?enhanced';
+	import jem078 from '#lib/images/jeannette/2012-08-26-221351.jpg?enhanced';
 	import jem079 from '#lib/images/jeannette/198008b.jpg?enhanced';
 	import jem080 from '#lib/images/jeannette/198104Lanzarote.jpg?enhanced';
 	import jem081 from '#lib/images/jeannette/198104LanzaroteB.jpg?enhanced';
@@ -123,8 +109,8 @@
 	import jem100 from '#lib/images/jeannette/20241201_0002.jpg?enhanced';
 	import jem101 from '#lib/images/jeannette/20241201_002.jpg?enhanced';
 	import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
-	// import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
-	// import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
+	import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
+	import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
 	import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
 
 	/** @type {{ image: import('@sveltejs/enhanced-img').Picture, caption: string, filename?: string }[]} */
@@ -497,67 +483,67 @@
 			caption:
 				'Jeannette heading home from her eventful, and unfortunately last, Canada trip. <br/>July 2011, Calgary, Canada.'
 		},
-		// {
-		// 	image: jem067,
-		// 	caption: "Frank's funeral. November 2011, Leeds, Yorkshire."
-		// },
-		// {
-		// 	image: jem068,
-		// 	caption: 'Revisiting old memories up in Leeds. November 2011, Leeds, Yorkshire.'
-		// },
-		// {
-		// 	image: jem069,
-		// 	caption: 'Up in Leeds. November 2011, Leeds, Yorkshire.'
-		// },
-		// {
-		// 	image: jem070,
-		// 	caption: 'Her 80th, in the Ashburnham Arms. July 2012, Greenwich, London'
-		// },
-		// {
-		// 	image: jem071,
-		// 	caption: 'Her 80th, in the Ashburnham Arms. July 2012, Greenwich, London'
-		// },
-		// {
-		// 	image: jem072,
-		// 	caption:
-		// 		'The 80th celebratory Danube cruise! <br/>July 2012, somewhere alongside the Danube in Germany'
-		// },
-		// {
-		// 	image: jem073,
-		// 	caption: 'July 2012, somewhere alongside the Danube in Germany'
-		// },
-		// {
-		// 	image: jem074,
-		// 	caption: 'July 2012, somewhere alongside the Danube in Germany'
-		// },
-		// {
-		// 	image: jem075,
-		// 	caption: 'July 2012, somewhere on the Danube in Germany'
-		// },
-		// {
-		// 	image: jem076,
-		// 	caption: 'July 2012, somewhere on the Danube in Germany'
-		// },
-		// {
-		// 	image: jem077,
-		// 	caption: "Out to celebrate Dave's 60th. August 2012, London"
-		// },
-		// {
-		// 	image: jem078,
-		// 	caption: 'With Georgia. August 2012, London'
-		// },
-		// {
-		// 	image: jem083,
-		// 	caption: ''
-		// },
-		// {
-		// 	image: jem103,
-		// 	caption: ''
-		// },
-		// {
-		// 	image: jem104,
-		// 	caption: ''
-		// },
+		{
+			image: jem067,
+			caption: "Frank's funeral. November 2011, Leeds, Yorkshire."
+		},
+		{
+			image: jem068,
+			caption: 'Revisiting old memories up in Leeds. November 2011, Leeds, Yorkshire.'
+		},
+		{
+			image: jem069,
+			caption: 'Up in Leeds. November 2011, Leeds, Yorkshire.'
+		},
+		{
+			image: jem070,
+			caption: 'Her 80th, in the Ashburnham Arms. July 2012, Greenwich, London'
+		},
+		{
+			image: jem071,
+			caption: 'Her 80th, in the Ashburnham Arms. July 2012, Greenwich, London'
+		},
+		{
+			image: jem072,
+			caption:
+				'The 80th celebratory Danube cruise! <br/>July 2012, somewhere alongside the Danube in Germany'
+		},
+		{
+			image: jem073,
+			caption: 'July 2012, somewhere alongside the Danube in Germany'
+		},
+		{
+			image: jem074,
+			caption: 'July 2012, somewhere alongside the Danube in Germany'
+		},
+		{
+			image: jem075,
+			caption: 'July 2012, somewhere on the Danube in Germany'
+		},
+		{
+			image: jem076,
+			caption: 'July 2012, somewhere on the Danube in Germany'
+		},
+		{
+			image: jem077,
+			caption: "Out to celebrate Dave's 60th. August 2012, London"
+		},
+		{
+			image: jem078,
+			caption: 'With Georgia. August 2012, London'
+		},
+		{
+			image: jem083,
+			caption: ''
+		},
+		{
+			image: jem103,
+			caption: ''
+		},
+		{
+			image: jem104,
+			caption: ''
+		},
 		{
 			image: jem105,
 			caption: ''
