@@ -105,9 +105,9 @@
 	import jem082 from '#lib/images/jeannette/20241129_0002.jpg?enhanced';
 	// import jem083 from '#lib/images/jeannette/20241129_0004.jpg?enhanced';
 	// import jem084 from '#lib/images/jeannette/20241129_0012.jpg?enhanced';
-	import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
-	import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
-	import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
+	// import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
+	// import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
+	// import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
 	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
 	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
 	import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
@@ -272,11 +272,11 @@
 			image: jem026,
 			caption:
 				'Jeannette, in the back garden. <br/>1965 or thereabouts, Ashburnham Grove, Greenwich, London.'
+		},
+		{
+			image: jem027,
+			caption: 'Jeannette and Nicolas on some now-forgotten family holiday in England. 1966.'
 		}
-		// {
-		// 	image: jem027,
-		// 	caption: 'Jeannette and Nicolas on some now-forgotten family holiday in England. 1966.'
-		// },
 		// {
 		// 	image: jem099,
 		// 	caption: 'About to leave home for Switzerland. <br/>1964?, Greenwich, London'
