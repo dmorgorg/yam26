@@ -103,11 +103,11 @@
 	// import jem080 from '#lib/images/jeannette/198104Lanzarote.jpg?enhanced';
 	// import jem081 from '#lib/images/jeannette/198104LanzaroteB.jpg?enhanced';
 	import jem082 from '#lib/images/jeannette/20241129_0002.jpg?enhanced';
-	// import jem083 from '#lib/images/jeannette/20241129_0004.jpg?enhanced';
-	// import jem084 from '#lib/images/jeannette/20241129_0012.jpg?enhanced';
-	// import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
-	// import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
-	// import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
+	import jem083 from '#lib/images/jeannette/20241129_0004.jpg?enhanced';
+	import jem084 from '#lib/images/jeannette/20241129_0012.jpg?enhanced';
+	import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
+	import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
+	import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
 	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
 	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
 	import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
