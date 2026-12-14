@@ -1,54 +1,35 @@
-# sv
+## Local build and Vercel deployment
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Run these commands from the project directory:
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
+```bash
+cd ~/kitsvelte/yam26
 ```
 
-To recreate this project with the same configuration:
+### 1. Save your work
 
-```sh
-# recreate this project
-npx sv@1.10.0 create --template minimal --no-types --add enhanced-img sveltekit-adapter="adapter:vercel" prettier --install npm yam26
+Commit and push your changes to GitHub as usual. If automatic Vercel Git builds remain enabled, the push may also start a remote build.
+
+### 2. Build and deploy a preview
+
+```bash
+npx --yes --package=vercel -- vercel pull --environment=preview
+npx --yes --package=vercel -- vercel build
+npx --yes --package=vercel -- vercel deploy --prebuilt
 ```
 
-## Adding features
+Open the **Preview** URL and check the site.
 
-Add features to your project with `sv add`:
+### 3. Build and deploy to production
 
-```sh
-npx sv add
+Once the preview looks right:
+
+```bash
+npx --yes --package=vercel -- vercel pull --environment=production
+npx --yes --package=vercel -- vercel build --prod
+npx --yes --package=vercel -- vercel deploy --prebuilt --prod
 ```
 
-For example, to add Tailwind CSS:
+Check the live site after the deployment finishes.
 
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
+**Keep the image cache:** `npm ci` removes `node_modules`, including the `imagetools` cache. Back it up first if you need to run `npm ci`.

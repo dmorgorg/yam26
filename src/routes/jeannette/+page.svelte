@@ -99,15 +99,15 @@
 	// import jem076 from '#lib/images/jeannette/2012-07-29-222304.jpg?enhanced';
 	// import jem077 from '#lib/images/jeannette/2012-08-26-195052.jpg?enhanced';
 	// import jem078 from '#lib/images/jeannette/2012-08-26-221351.jpg?enhanced';
-	// import jem079 from '#lib/images/jeannette/198008b.jpg?enhanced';
-	// import jem080 from '#lib/images/jeannette/198104Lanzarote.jpg?enhanced';
-	// import jem081 from '#lib/images/jeannette/198104LanzaroteB.jpg?enhanced';
+	import jem079 from '#lib/images/jeannette/198008b.jpg?enhanced';
+	import jem080 from '#lib/images/jeannette/198104Lanzarote.jpg?enhanced';
+	import jem081 from '#lib/images/jeannette/198104LanzaroteB.jpg?enhanced';
 	import jem082 from '#lib/images/jeannette/20241129_0002.jpg?enhanced';
 	// import jem083 from '#lib/images/jeannette/20241129_0004.jpg?enhanced';
 	// import jem084 from '#lib/images/jeannette/20241129_0012.jpg?enhanced';
 	// import jem085 from '#lib/images/jeannette/20241129_0014.jpg?enhanced';
 	// import jem086 from '#lib/images/jeannette/20241130_0006.jpg?enhanced';
-	// import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
+	import jem087 from '#lib/images/jeannette/20241130_0007.jpg?enhanced';
 	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
 	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
 	import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
@@ -117,12 +117,12 @@
 	import jem094 from '#lib/images/jeannette/20241130_0020.jpg?enhanced';
 	import jem095 from '#lib/images/jeannette/20241130_0022_0001.jpg?enhanced';
 	import jem096 from '#lib/images/jeannette/20241130_0022.jpg?enhanced';
-	// import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
-	// import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
-	// import jem099 from '#lib/images/jeannette/20241201_001.jpg?enhanced';
-	// import jem100 from '#lib/images/jeannette/20241201_0002.jpg?enhanced';
-	// import jem101 from '#lib/images/jeannette/20241201_002.jpg?enhanced';
-	// import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
+	import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
+	import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
+	import jem099 from '#lib/images/jeannette/20241201_001.jpg?enhanced';
+	import jem100 from '#lib/images/jeannette/20241201_0002.jpg?enhanced';
+	import jem101 from '#lib/images/jeannette/20241201_002.jpg?enhanced';
+	import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
 	// import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
 	// import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
 	// import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
@@ -276,77 +276,77 @@
 		{
 			image: jem027,
 			caption: 'Jeannette and Nicolas on some now-forgotten family holiday in England. 1966.'
+		},
+		{
+			image: jem099,
+			caption: 'About to leave home for Switzerland. <br/>1964?, Greenwich, London'
+		},
+		{
+			image: jem098,
+			caption:
+				'On the ferry to Ostend for another summer road trip to Switzerland. <br/>1964?, Somewhere between England and Belgium.'
+		},
+		{
+			image: jem097,
+			caption: 'Overnight camping spot in the Black Forest. <br/>1964?, Somewhere in Germany.'
+		},
+		{
+			image: jem101,
+			caption: 'A quiet spot for the night. <br/>1964?, Somewhere in Germany.'
+		},
+		{
+			image: jem100,
+			caption: 'In Canada, visiting Dave and Bev. 2024 '
+		},
+		{
+			image: jem102,
+			caption: 'Alongside the Cutty Sark. <br/>1965?, Greenwich, London.'
+		},
+		{
+			image: jem028,
+			caption: 'Family holiday in Switzerland? Released from the tyranny of school uniforms! 1966.'
+		},
+		{
+			image: jem030,
+			caption: 'Swiss passport, 1975.'
+		},
+		{
+			image: jem079,
+			caption: 'With Frank in Kananaskis. 1980?, Chain Lakes, Kananaskis, Alberta'
+		},
+		{
+			image: jem080,
+			caption: 'In Lanzarote. 1981?, Canary Islands, Spain'
+		},
+		{
+			image: jem081,
+			caption: 'In Lanzarote. 1981?, Canary Islands, Spain'
+		},
+		{
+			image: jem091,
+			caption: 'Jeannette, teacher. 1990?, London.'
+		},
+		{
+			image: jem087,
+			caption: 'Bev and Jeannette. 1998? Calgary, Canada.'
+		},
+		{
+			image: jem031,
+			caption: 'Frank and Jeannette visiting Canada. Around 1990, Drumheller, Alberta, Canada.'
+		},
+		{
+			image: jem034,
+			caption:
+				'Jeannette in the Canyonlands, on a long drive from Canada to Texas. February, 1993, Canyonlands National Park, Utah, US.'
+		},
+		{
+			image: jem035,
+			caption: 'Jeannette somewhere around Moab. 1993, Utah, US.'
+		},
+		{
+			image: jem036,
+			caption: 'Jeannette at Delicate Arch in the Arches National Park. 1993, Utah, US'
 		}
-		// {
-		// 	image: jem099,
-		// 	caption: 'About to leave home for Switzerland. <br/>1964?, Greenwich, London'
-		// },
-		// {
-		// 	image: jem098,
-		// 	caption:
-		// 		'On the ferry to Ostend for another summer road trip to Switzerland. <br/>1964?, Somewhere between England and Belgium.'
-		// },
-		// {
-		// 	image: jem097,
-		// 	caption: 'Overnight camping spot in the Black Forest. <br/>1964?, Somewhere in Germany.'
-		// },
-		// {
-		// 	image: jem101,
-		// 	caption: 'A quiet spot for the night. <br/>1964?, Somewhere in Germany.'
-		// },
-		// {
-		// 	image: jem100,
-		// 	caption: 'In Canada, visiting Dave and Bev. 2024 '
-		// },
-		// {
-		// 	image: jem102,
-		// 	caption: 'Alongside the Cutty Sark. <br/>1965?, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem028,
-		// 	caption: 'Family holiday in Switzerland? Released from the tyranny of school uniforms! 1966.'
-		// },
-		// {
-		// 	image: jem030,
-		// 	caption: 'Swiss passport, 1975.'
-		// },
-		// {
-		// 	image: jem079,
-		// 	caption: 'With Frank in Kananaskis. 1980?, Chain Lakes, Kananaskis, Alberta'
-		// },
-		// {
-		// 	image: jem080,
-		// 	caption: 'In Lanzarote. 1981?, Canary Islands, Spain'
-		// },
-		// {
-		// 	image: jem081,
-		// 	caption: 'In Lanzarote. 1981?, Canary Islands, Spain'
-		// },
-		// {
-		// 	image: jem091,
-		// 	caption: 'Jeannette, teacher. 1990?, London.'
-		// },
-		// {
-		// 	image: jem087,
-		// 	caption: 'Bev and Jeannette. 1998? Calgary, Canada.'
-		// },
-		// {
-		// 	image: jem031,
-		// 	caption: 'Frank and Jeannette visiting Canada. Around 1990, Drumheller, Alberta, Canada.'
-		// },
-		// {
-		// 	image: jem034,
-		// 	caption:
-		// 		'Jeannette in the Canyonlands, on a long drive from Canada to Texas. February, 1993, Canyonlands National Park, Utah, US.'
-		// },
-		// {
-		// 	image: jem035,
-		// 	caption: 'Jeannette somewhere around Moab. 1993, Utah, US.'
-		// },
-		// {
-		// 	image: jem036,
-		// 	caption: 'Jeannette at Delicate Arch in the Arches National Park. 1993, Utah, US'
-		// },
 		// {
 		// 	image: jem032,
 		// 	caption:
