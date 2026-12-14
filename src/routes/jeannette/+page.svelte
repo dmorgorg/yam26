@@ -551,7 +551,7 @@
 	];
 </script>
 
-<div class="container wall-art-page">
+<div class="container">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>

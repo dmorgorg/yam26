@@ -118,6 +118,7 @@ main.album-page .caption {
 main.album-page .filename {
   font-family: jost;
   font-family: "Courier New", Courier, monospace;
+  font-size: 80%;
   font-weight: bold;
 }
 
