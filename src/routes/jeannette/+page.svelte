@@ -111,21 +111,21 @@
 	import jem088 from '#lib/images/jeannette/20241130_0010.jpg?enhanced';
 	import jem089 from '#lib/images/jeannette/20241130_0011.jpg?enhanced';
 	import jem090 from '#lib/images/jeannette/20241130_0012.jpg?enhanced';
-	// import jem091 from '#lib/images/jeannette/20241130_0017.jpg?enhanced';
+	import jem091 from '#lib/images/jeannette/20241130_0017.jpg?enhanced';
 	import jem092 from '#lib/images/jeannette/20241130_0018.jpg?enhanced';
 	import jem093 from '#lib/images/jeannette/20241130_0019.jpg?enhanced';
 	import jem094 from '#lib/images/jeannette/20241130_0020.jpg?enhanced';
 	import jem095 from '#lib/images/jeannette/20241130_0022_0001.jpg?enhanced';
 	import jem096 from '#lib/images/jeannette/20241130_0022.jpg?enhanced';
-	// import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
-	// import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
-	// import jem099 from '#lib/images/jeannette/20241201_001.jpg?enhanced';
-	// import jem100 from '#lib/images/jeannette/20241201_0002.jpg?enhanced';
-	// import jem101 from '#lib/images/jeannette/20241201_002.jpg?enhanced';
-	// import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
-	// import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
-	// import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
-	// import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
+	import jem097 from '#lib/images/jeannette/20241130_0023.jpg?enhanced';
+	import jem098 from '#lib/images/jeannette/20241130_0024.jpg?enhanced';
+	import jem099 from '#lib/images/jeannette/20241201_001.jpg?enhanced';
+	import jem100 from '#lib/images/jeannette/20241201_0002.jpg?enhanced';
+	import jem101 from '#lib/images/jeannette/20241201_002.jpg?enhanced';
+	import jem102 from '#lib/images/jeannette/20241201_003.jpg?enhanced';
+	import jem103 from '#lib/images/jeannette/1975.jpg?enhanced';
+	import jem104 from '#lib/images/jeannette/20241201_0003.jpg?enhanced';
+	import jem105 from '#lib/images/jeannette/20241201_0004.jpg?enhanced';
 
 	/** @type {{ image: import('@sveltejs/enhanced-img').Picture, caption: string, filename?: string }[]} */
 	export const imagesArray = [
