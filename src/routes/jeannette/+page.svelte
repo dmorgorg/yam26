@@ -52,12 +52,12 @@
 	import jem029 from '#lib/images/jeannette/1966b.jpg?enhanced';
 	import jem030 from '#lib/images/jeannette/1980passport.jpg?enhanced';
 	import jem031 from '#lib/images/jeannette/1990ish.jpg?enhanced';
-	// import jem032 from '#lib/images/jeannette/1993.jpg?enhanced';
-	// import jem033 from '#lib/images/jeannette/1993b.jpg?enhanced';
-	// import jem034 from '#lib/images/jeannette/1993bc.jpg?enhanced';
-	// import jem035 from '#lib/images/jeannette/1993c.jpg?enhanced';
-	// import jem036 from '#lib/images/jeannette/1993d.jpg?enhanced';
-	// import jem037 from '#lib/images/jeannette/1993e.jpg?enhanced';
+	import jem032 from '#lib/images/jeannette/1993.jpg?enhanced';
+	import jem033 from '#lib/images/jeannette/1993b.jpg?enhanced';
+	import jem034 from '#lib/images/jeannette/1993bc.jpg?enhanced';
+	import jem035 from '#lib/images/jeannette/1993c.jpg?enhanced';
+	import jem036 from '#lib/images/jeannette/1993d.jpg?enhanced';
+	import jem037 from '#lib/images/jeannette/1993e.jpg?enhanced';
 	// import jem038 from '#lib/images/jeannette/1995ish.jpg?enhanced';
 	// import jem039 from '#lib/images/jeannette/1997.jpg?enhanced';
 	// import jem040 from '#lib/images/jeannette/1998ish.jpg?enhanced';
