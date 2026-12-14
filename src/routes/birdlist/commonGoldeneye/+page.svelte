@@ -36,13 +36,13 @@
 	];
 </script>
 
-<div class="container bird-list-species-page">
+<div class="container">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
-	<main>
+	<main class="album-page">
 		{#each imagesArray as img, index}
 			<div class="thumbnail">
 				<button

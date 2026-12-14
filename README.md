@@ -18,6 +18,8 @@ npx --yes --package=vercel -- vercel build
 npx --yes --package=vercel -- vercel deploy --prebuilt
 ```
 
+The first command downloads the Vercel CLI if needed and may prompt you to log in and link the project. Choose **Search all projects**, then select the existing `yam26` project rather than creating a new one. It downloads the preview settings; the next two commands build locally and upload the result to Vercel.
+
 Open the **Preview** URL and check the site.
 
 ### 3. Build and deploy to production

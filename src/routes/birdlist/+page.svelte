@@ -12,7 +12,7 @@
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
-	<main>
+	<main class="photo-album">
 		<div class="lists">
 			<section class="alpha">
 				<ol>
