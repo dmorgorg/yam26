@@ -35,3 +35,20 @@ npx --yes --package=vercel -- vercel deploy --prebuilt --prod
 Check the live site after the deployment finishes.
 
 **Keep the image cache:** `npm ci` removes `node_modules`, including the `imagetools` cache. Back it up first if you need to run `npm ci`.
+
+### Simplified...Minimally...
+
+Initially, install the `vercel` package:
+
+```bash
+npm i -g vercel
+```
+
+then:
+
+```bash
+vercel build
+vercel deploy --prebuilt --prod
+```
+
+Simple and fixes the timeout problems by building locally.

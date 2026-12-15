@@ -38,6 +38,78 @@
 	import sp027 from '#lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
 	import sp28 from '#lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
 	import sp29 from '#lib/images/2024SpainAndPortugal/2024-05-14-121055.jpg?enhanced';
+	import sp30 from '#lib/images/2024SpainAndPortugal/2024-05-14-121141.jpg?enhanced';
+	import sp31 from '#lib/images/2024SpainAndPortugal/2024-05-14-121317.jpg?enhanced';
+	import sp32 from '#lib/images/2024SpainAndPortugal/2024-05-14-123028.jpg?enhanced';
+	import sp33 from '#lib/images/2024SpainAndPortugal/2024-05-14-123402.jpg?enhanced';
+	import sp34 from '#lib/images/2024SpainAndPortugal/2024-05-14-123634.jpg?enhanced';
+	// import sp35 from '#lib/images/2024SpainAndPortugal/2024-05-14-123744.jpg?enhanced';
+	// import sp36 from '#lib/images/2024SpainAndPortugal/2024-05-14-123904.jpg?enhanced';
+	import sp37 from '#lib/images/2024SpainAndPortugal/2024-05-14-130051.jpg?enhanced';
+	import sp38 from '#lib/images/2024SpainAndPortugal/2024-05-14-130328.jpg?enhanced';
+	import sp39 from '#lib/images/2024SpainAndPortugal/2024-05-14-131511.jpg?enhanced';
+	import sp40 from '#lib/images/2024SpainAndPortugal/2024-05-14-131827.jpg?enhanced';
+	import sp41 from '#lib/images/2024SpainAndPortugal/2024-05-16-140830.jpg?enhanced';
+	import sp42 from '#lib/images/2024SpainAndPortugal/2024-05-16-140917.jpg?enhanced';
+	import sp43 from '#lib/images/2024SpainAndPortugal/2024-05-16-140930.jpg?enhanced';
+	import sp44 from '#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg?enhanced';
+	import sp45 from '#lib/images/2024SpainAndPortugal/2024-05-16-151832.jpg?enhanced';
+	import sp46 from '#lib/images/2024SpainAndPortugal/2024-05-16-171435.jpg?enhanced';
+	import sp47 from '#lib/images/2024SpainAndPortugal/2024-05-17-113336.jpg?enhanced';
+	import sp48 from '#lib/images/2024SpainAndPortugal/2024-05-17-141845.jpg?enhanced';
+	import sp50 from '#lib/images/2024SpainAndPortugal/2024-05-17-150120.jpg?enhanced';
+	import sp51 from '#lib/images/2024SpainAndPortugal/2024-05-17-153815.jpg?enhanced';
+	import sp52 from '#lib/images/2024SpainAndPortugal/2024-05-17-154535.jpg?enhanced';
+	import sp53 from '#lib/images/2024SpainAndPortugal/2024-05-17-160718.jpg?enhanced';
+	import sp54 from '#lib/images/2024SpainAndPortugal/2024-05-18-125246.jpg?enhanced';
+	import sp55 from '#lib/images/2024SpainAndPortugal/2024-05-19-115518.jpg?enhanced';
+	import sp56 from '#lib/images/2024SpainAndPortugal/2024-05-19-120459.jpg?enhanced';
+	import sp57 from '#lib/images/2024SpainAndPortugal/2024-05-19-122551.jpg?enhanced';
+	import sp58 from '#lib/images/2024SpainAndPortugal/2024-05-19-131057.jpg?enhanced';
+	import sp59 from '#lib/images/2024SpainAndPortugal/2024-05-19-155358.jpg?enhanced';
+	import sp60 from '#lib/images/2024SpainAndPortugal/2024-05-19-160457.jpg?enhanced';
+	import sp61 from '#lib/images/2024SpainAndPortugal/2024-05-19-160606.jpg?enhanced';
+	import sp62 from '#lib/images/2024SpainAndPortugal/2024-05-20-121359.jpg?enhanced';
+	import sp63 from '#lib/images/2024SpainAndPortugal/2024-05-21-111158.jpg?enhanced';
+	import sp64 from '#lib/images/2024SpainAndPortugal/2024-05-21-112230.jpg?enhanced';
+	import sp65 from '#lib/images/2024SpainAndPortugal/2024-05-21-112453.jpg?enhanced';
+	import sp66 from '#lib/images/2024SpainAndPortugal/2024-05-21-115832.jpg?enhanced';
+	import sp67 from '#lib/images/2024SpainAndPortugal/2024-05-21-120002.jpg?enhanced';
+	import sp68 from '#lib/images/2024SpainAndPortugal/2024-05-21-131751.jpg?enhanced';
+	import sp69 from '#lib/images/2024SpainAndPortugal/2024-05-21-133751.jpg?enhanced';
+	import sp70 from '#lib/images/2024SpainAndPortugal/2024-05-21-133854.jpg?enhanced';
+	import sp71 from '#lib/images/2024SpainAndPortugal/2024-05-21-141345.jpg?enhanced';
+	import sp72 from '#lib/images/2024SpainAndPortugal/2024-05-21-150501-1.jpg?enhanced';
+	import sp73 from '#lib/images/2024SpainAndPortugal/2024-05-21-151251.jpg?enhanced';
+	import sp74 from '#lib/images/2024SpainAndPortugal/2024-05-22-110639.jpg?enhanced';
+	import sp75 from '#lib/images/2024SpainAndPortugal/2024-05-22-111427.jpg?enhanced';
+	import sp76 from '#lib/images/2024SpainAndPortugal/2024-05-22-133858.jpg?enhanced';
+	import sp77 from '#lib/images/2024SpainAndPortugal/2024-05-22-160905.jpg?enhanced';
+	import sp78 from '#lib/images/2024SpainAndPortugal/2024-05-22-162508.jpg?enhanced';
+	import sp79 from '#lib/images/2024SpainAndPortugal/2024-05-22-183532.jpg?enhanced';
+	import sp80 from '#lib/images/2024SpainAndPortugal/2024-05-23-092732.jpg?enhanced';
+	import sp81 from '#lib/images/2024SpainAndPortugal/2024-05-23-103712.jpg?enhanced';
+	import sp82 from '#lib/images/2024SpainAndPortugal/2024-05-23-103936.jpg?enhanced';
+	import sp83 from '#lib/images/2024SpainAndPortugal/2024-05-24-092515.jpg?enhanced';
+	import sp84 from '#lib/images/2024SpainAndPortugal/2024-05-24-093528.jpg?enhanced';
+	import sp85 from '#lib/images/2024SpainAndPortugal/2024-05-24-103947.jpg?enhanced';
+	import sp86 from '#lib/images/2024SpainAndPortugal/2024-05-24-110352.jpg?enhanced';
+	import sp87 from '#lib/images/2024SpainAndPortugal/2024-05-24-115409.jpg?enhanced';
+	import sp88 from '#lib/images/2024SpainAndPortugal/2024-05-24-125921.jpg?enhanced';
+	import sp89 from '#lib/images/2024SpainAndPortugal/2024-05-25-114055.jpg?enhanced';
+	import sp90 from '#lib/images/2024SpainAndPortugal/2024-05-25-120325.jpg?enhanced';
+	import sp91 from '#lib/images/2024SpainAndPortugal/2024-05-27-113807.jpg?enhanced';
+	import sp92 from '#lib/images/2024SpainAndPortugal/2024-05-27-164521.jpg?enhanced';
+	import sp93 from '#lib/images/2024SpainAndPortugal/2024-05-28-155727.jpg?enhanced';
+	import sp94 from '#lib/images/2024SpainAndPortugal/2024-05-28-161719.jpg?enhanced';
+	import sp95 from '#lib/images/2024SpainAndPortugal/2024-05-28-181919.jpg?enhanced';
+	import sp96 from '#lib/images/2024SpainAndPortugal/2024-05-29-164249.jpg?enhanced';
+	import sp97 from '#lib/images/2024SpainAndPortugal/2024-05-30-095422.jpg?enhanced';
+	import sp98 from '#lib/images/2024SpainAndPortugal/2024-05-30-100221.jpg?enhanced';
+	import sp99 from '#lib/images/2024SpainAndPortugal/2024-05-31-185458.jpg?enhanced';
+	import sp100 from '#lib/images/2024SpainAndPortugal/2024-05-31-191730.jpg?enhanced';
+	import sp101 from '#lib/images/2024SpainAndPortugal/2024-05-31-191738.jpg?enhanced';
+	import sp102 from '#lib/images/2024SpainAndPortugal/2024-05-31-194359.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -194,9 +266,368 @@
 		},
 		{
 			image: sp29,
-			caption:
-				'Le&oacute;n, with the camino route marked in shells, and the cathedral in the background',
+			caption: 'Le&oacute;n Cathedral',
 			filename: '2024-05-14-121055.jpg'
+		},
+		{
+			image: sp30,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-121055.jpg'
+		},
+		{
+			image: sp31,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-121317.jpg'
+		},
+		{
+			image: sp32,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-123028.jpg'
+		},
+		{
+			image: sp33,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-123402.jpg'
+		},
+		{
+			image: sp34,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-123634.jpg'
+		},
+		// {
+		// 	image: sp35,
+		// 	caption: 'Le&oacute;n Cathedral',
+		// 	filename: '2024-05-14-123744.jpg'
+		// },
+		// {
+		// 	image: sp36,
+		// 	caption: 'Le&oacute;n Cathedral',
+		// 	filename: '2024-05-14-123904.jpg'
+		// },
+		{
+			image: sp37,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-130051.jpg'
+		},
+		{
+			image: sp38,
+			caption: 'Le&oacute;n Cathedral',
+			filename: '2024-05-14-130328.jpg'
+		},
+		{
+			image: sp39,
+			caption: 'Le&oacute;n',
+			filename: '2024-05-14-131511.jpg'
+		},
+		{
+			image: sp40,
+			caption: 'Le&oacute;n',
+			filename: '2024-05-14-131827.jpg'
+		},
+		{
+			image: sp41,
+			caption: 'West of Le&oacute;n, sharing the route with the Camino Franc&eacute;s for a while',
+			filename: '2024-05-16-140830.jpg'
+		},
+		{
+			image: sp42,
+			caption: 'West of Le&oacute;n, sharing the route with the Camino Franc&eacute;s',
+			filename: '2024-05-16-140917.jpg'
+		},
+		{
+			image: sp43,
+			caption: 'West of Le&oacute;n, sharing the route with the Camino Franc&eacute;s',
+			filename: '2024-05-16-140930.jpg'
+		},
+		{
+			image: sp44,
+			caption: 'A small town, west of Le&oacute;n',
+			filename: '2024-05-16-151818.jpg'
+		},
+		{
+			image: sp45,
+			caption: 'A small town, west of Le&oacute;n',
+			filename: '2024-05-16-151832.jpg'
+		},
+		{
+			image: sp46,
+			caption: 'Storks aplenty',
+			filename: '2024-05-16-171435.jpg'
+		},
+		{
+			image: sp47,
+			caption: '',
+			filename: '2024-05-17-113336.jpg'
+		},
+		{
+			image: sp48,
+			caption: '',
+			filename: '2024-05-17-141845.jpg'
+		},
+		{
+			image: sp50,
+			caption: '',
+			filename: '2024-05-17-150120.jpg'
+		},
+		{
+			image: sp51,
+			caption: '',
+			filename: '2024-05-17-153815.jpg'
+		},
+		{
+			image: sp52,
+			caption: '',
+			filename: '2024-05-17-154535.jpg'
+		},
+		{
+			image: sp53,
+			caption: '',
+			filename: '2024-05-17-160718.jpg'
+		},
+		{
+			image: sp54,
+			caption: '',
+			filename: '2024-05-18-125246.jpg'
+		},
+		{
+			image: sp55,
+			caption: '',
+			filename: '2024-05-19-115518.jpg'
+		},
+		{
+			image: sp56,
+			caption: '',
+			filename: '2024-05-19-120459.jpg'
+		},
+		{
+			image: sp57,
+			caption: '',
+			filename: '2024-05-19-122551.jpg'
+		},
+		{
+			image: sp58,
+			caption: '',
+			filename: '2024-05-19-131057.jpg'
+		},
+		{
+			image: sp59,
+			caption: '',
+			filename: '2024-05-19-155358.jpg'
+		},
+		{
+			image: sp60,
+			caption: '',
+			filename: '2024-05-19-160457.jpg'
+		},
+		{
+			image: sp61,
+			caption: '',
+			filename: '2024-05-19-160606.jpg'
+		},
+		{
+			image: sp62,
+			caption: '',
+			filename: '2024-05-20-121359.jpg'
+		},
+		{
+			image: sp63,
+			caption: '',
+			filename: '2024-05-21-111158.jpg'
+		},
+		{
+			image: sp64,
+			caption: '',
+			filename: '2024-05-21-112230.jpg'
+		},
+		{
+			image: sp65,
+			caption: '',
+			filename: '2024-05-21-112453.jpg'
+		},
+		{
+			image: sp66,
+			caption: '',
+			filename: '2024-05-21-115832.jpg'
+		},
+		{
+			image: sp67,
+			caption: '',
+			filename: '2024-05-21-120002.jpg'
+		},
+		{
+			image: sp68,
+			caption: '',
+			filename: '2024-05-21-131751.jpg'
+		},
+		{
+			image: sp69,
+			caption: '',
+			filename: '2024-05-21-133751.jpg'
+		},
+		{
+			image: sp70,
+			caption: '',
+			filename: '2024-05-21-133854.jpg'
+		},
+		{
+			image: sp71,
+			caption: '',
+			filename: '2024-05-21-141345.jpg'
+		},
+		{
+			image: sp72,
+			caption: '',
+			filename: '2024-05-21-150501-1.jpg'
+		},
+		{
+			image: sp73,
+			caption: '',
+			filename: '2024-05-21-151251.jpg'
+		},
+		{
+			image: sp74,
+			caption: '',
+			filename: '2024-05-22-110639.jpg'
+		},
+		{
+			image: sp75,
+			caption: '',
+			filename: '2024-05-22-111427.jpg'
+		},
+		{
+			image: sp76,
+			caption: '',
+			filename: '2024-05-22-133858.jpg'
+		},
+		{
+			image: sp77,
+			caption: '',
+			filename: '2024-05-22-160905.jpg'
+		},
+		{
+			image: sp78,
+			caption: '',
+			filename: '2024-05-22-162508.jpg'
+		},
+		{
+			image: sp79,
+			caption: '',
+			filename: '2024-05-22-183532.jpg'
+		},
+		{
+			image: sp80,
+			caption: '',
+			filename: '2024-05-23-092732.jpg'
+		},
+		{
+			image: sp81,
+			caption: '',
+			filename: '2024-05-23-103712.jpg'
+		},
+		{
+			image: sp82,
+			caption: '',
+			filename: '2024-05-23-103936.jpg'
+		},
+		{
+			image: sp83,
+			caption: '',
+			filename: '2024-05-24-092515.jpg'
+		},
+		{
+			image: sp84,
+			caption: '',
+			filename: '2024-05-24-093528.jpg'
+		},
+		{
+			image: sp85,
+			caption: '',
+			filename: '2024-05-24-103947.jpg'
+		},
+		{
+			image: sp86,
+			caption: '',
+			filename: '2024-05-24-110352.jpg'
+		},
+		{
+			image: sp87,
+			caption: '',
+			filename: '2024-05-24-115409.jpg'
+		},
+		{
+			image: sp88,
+			caption: '',
+			filename: '2024-05-24-125921.jpg'
+		},
+		{
+			image: sp89,
+			caption: '',
+			filename: '2024-05-25-114055.jpg'
+		},
+		{
+			image: sp90,
+			caption: '',
+			filename: '2024-05-25-120325.jpg'
+		},
+		{
+			image: sp91,
+			caption: '',
+			filename: '2024-05-27-113807.jpg'
+		},
+		{
+			image: sp92,
+			caption: '',
+			filename: '2024-05-27-164521.jpg'
+		},
+		{
+			image: sp93,
+			caption: '',
+			filename: '2024-05-28-155727.jpg'
+		},
+		{
+			image: sp94,
+			caption: '',
+			filename: '2024-05-28-161719.jpg'
+		},
+		{
+			image: sp95,
+			caption: '',
+			filename: '2024-05-28-181919.jpg'
+		},
+		{
+			image: sp96,
+			caption: '',
+			filename: '2024-05-29-164249.jpg'
+		},
+		{
+			image: sp97,
+			caption: '',
+			filename: '2024-05-30-095422.jpg'
+		},
+		{
+			image: sp98,
+			caption: '',
+			filename: '2024-05-30-100221.jpg'
+		},
+		{
+			image: sp99,
+			caption: '',
+			filename: '2024-05-31-185485.jpg'
+		},
+		{
+			image: sp100,
+			caption: '',
+			filename: '2024-05-31-191730.jpg'
+		},
+		{
+			image: sp101,
+			caption: '',
+			filename: '2024-05-31-191738.jpg'
+		},
+		{
+			image: sp102,
+			caption: '',
+			filename: '2024-05-31-194359.jpg'
 		}
 	];
 </script>
