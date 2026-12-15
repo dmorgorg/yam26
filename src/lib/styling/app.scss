@@ -17,10 +17,13 @@ body {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: space-evenly;
-	width: 90%;
+	// width: 90%;
 	margin-inline: auto;
 	margin-top: 3em;
 	gap: 1em;
+	overflow: auto;
+	padding-top: 1em;
+	scrollbar-gutter: stable;
 
 	a:link,
 	a:visited,

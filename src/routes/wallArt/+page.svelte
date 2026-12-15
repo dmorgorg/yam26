@@ -14,6 +14,7 @@
 	let title = 'Wall Art';
 	let imageModal = $state();
 
+	/** @type {{ image: import('@sveltejs/enhanced-img').Picture, caption: string, filename?: string }[]} */
 	export const imagesArray = [
 		{
 			image: wallArt01,
@@ -53,13 +54,13 @@
 	];
 </script>
 
-<div class="container wall-art-page">
+<div class="container">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
-	<main>
+	<main class="album-page">
 		{#each imagesArray as img, index}
 			<div class="thumbnail">
 				<button
@@ -74,7 +75,9 @@
 					/>
 				</button>
 				<div class="caption">{@html img.caption}</div>
-				<div class="filename">({@html img.filename})</div>
+				{#if img.filename}
+					<span class="filename">({img.filename})</span>
+				{/if}
 			</div>
 		{/each}
 	</main>
