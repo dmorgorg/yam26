@@ -50,16 +50,28 @@
 			<a href="/wallArt">
 				<div class="photo-link">
 					<enhanced:img
-						src="#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg"
+						src="#lib/images/2024SpainAndPortugal/05/2024-05-16-151818.jpg"
 						alt=" wall art"
 					/>
 					Wall Art
 				</div>
 			</a>
-			<a href="/2024SpainAndPortugal">
+			<a href="/2024SpainAndPortugalOne">
 				<div class="photo-link">
-					<enhanced:img src="#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg" alt="spain" />
-					2024 Spain and Portugal
+					<enhanced:img
+						src="#lib/images/2024SpainAndPortugal/05/2024-05-11-180051.jpg"
+						alt="spain"
+					/>
+					2024 Spain and Portugal I
+				</div>
+			</a>
+			<a href="/2024SpainAndPortugalTwo">
+				<div class="photo-link">
+					<enhanced:img
+						src="#lib/images/2024SpainAndPortugal/05/2024-05-11-180051.jpg"
+						alt="spain"
+					/>
+					2024 Spain and Portugal II
 				</div>
 			</a>
 		</div>
