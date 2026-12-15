@@ -185,13 +185,13 @@
 
 <div class="container">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="bird-type">{title} ({count.blackbirds})</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 		<BirdsDropDown />
 	</div>
 
-	<div class="slider-container"><AlbumSlider3 bind:hIndex bind:vIndex {imagesArray} /></div>
+	<div class="slider-container"><AlbumSlider3 {hIndex} {vIndex} {imagesArray} /></div>
 </div>
 
 <div class="nav-controller">
