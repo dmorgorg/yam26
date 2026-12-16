@@ -68,7 +68,7 @@
 			<a href="/2024SpainAndPortugalTwo">
 				<div class="photo-link">
 					<enhanced:img
-						src="#lib/images/2024SpainAndPortugal/05/2024-05-11-180051.jpg"
+						src="#lib/images/2024SpainAndPortugal/06/2024-06-28-115300.jpg"
 						alt="spain"
 					/>
 					2024 Spain and Portugal II

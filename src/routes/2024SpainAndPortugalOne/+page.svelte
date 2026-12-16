@@ -57,6 +57,7 @@
 	import sp46 from '#lib/images/2024SpainAndPortugal/05/2024-05-16-171435.jpg?enhanced';
 	import sp47 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-113336.jpg?enhanced';
 	import sp48 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-141845.jpg?enhanced';
+	import sp49 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-142451.jpg?enhanced';
 	import sp50 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-150120.jpg?enhanced';
 	import sp51 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-153815.jpg?enhanced';
 	import sp52 from '#lib/images/2024SpainAndPortugal/05/2024-05-17-154535.jpg?enhanced';
@@ -356,22 +357,27 @@
 		},
 		{
 			image: sp47,
-			caption: '',
+			caption: 'Back heading south on the Ruta de La Plata',
 			filename: '2024-05-17-113336.jpg'
 		},
 		{
 			image: sp48,
-			caption: '',
+			caption: 'Picking dirt road options from cycle.travel. ',
 			filename: '2024-05-17-141845.jpg'
 		},
 		{
+			image: sp49,
+			caption: 'Empty farmland, lovely riding and surroundings.',
+			filename: '2024-05-17-142451.jpg'
+		},
+		{
 			image: sp50,
-			caption: '',
+			caption: 'Quiet riding, no-one about...',
 			filename: '2024-05-17-150120.jpg'
 		},
 		{
 			image: sp51,
-			caption: '',
+			caption: 'Afternoon storms building',
 			filename: '2024-05-17-153815.jpg'
 		},
 		{
@@ -386,7 +392,7 @@
 		},
 		{
 			image: sp54,
-			caption: '',
+			caption: 'Benavente, ',
 			filename: '2024-05-18-125246.jpg'
 		},
 		{

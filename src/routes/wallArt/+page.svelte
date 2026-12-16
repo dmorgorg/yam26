@@ -3,13 +3,15 @@
 	import ImageModal from '#lib/components/ImageModal.svelte';
 	import Spacer from '#lib/components/Spacer.svelte';
 	import '#lib/styling/app.scss';
-	import wallArt01 from '#lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
-	import wallArt02 from '#lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
-	import wallArt03 from '#lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
-	import wallArt04 from '#lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
-	import wallArt05 from '#lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
-	import wallArt06 from '#lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
-	import wallArt07 from '#lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
+	import wallArt01 from '#lib/images/2024SpainAndPortugal/05/2024-05-02-125625.jpg?enhanced';
+	import wallArt02 from '#lib/images/2024SpainAndPortugal/05/2024-05-02-125643.jpg?enhanced';
+	import wallArt03 from '#lib/images/2024SpainAndPortugal/05/2024-05-05-161813.jpg?enhanced';
+	import wallArt04 from '#lib/images/2024SpainAndPortugal/05/2024-05-05-165729.jpg?enhanced';
+	import wallArt05 from '#lib/images/2024SpainAndPortugal/05/2024-05-12-133951.jpg?enhanced';
+	import wallArt06 from '#lib/images/2024SpainAndPortugal/05/2024-05-12-180010.jpg?enhanced';
+	import wallArt07 from '#lib/images/2024SpainAndPortugal/05/2024-05-12-180351.jpg?enhanced';
+	import wallArt08 from '#lib/images/2024SpainAndPortugal/05/2024-05-16-151818.jpg?enhanced';
+	import wallArt09 from '#lib/images/2024SpainAndPortugal/05/2024-05-16-151832.jpg?enhanced';
 
 	let title = 'Wall Art';
 	let imageModal = $state();
@@ -50,6 +52,16 @@
 			image: wallArt07,
 			caption: 'Another bike shop on the outskirts of Le&oacute;n',
 			filename: '2024-05-12-180351.jpg'
+		},
+		{
+			image: wallArt08,
+			caption: 'Along the Camino Franc&eacute;s, west of Le&oacute;n',
+			filename: '2024-05-16-151818.jpg'
+		},
+		{
+			image: wallArt09,
+			caption: 'Along the Camino Franc&eacute;s, west of Le&oacute;n',
+			filename: '2024-05-16-151832.jpg'
 		}
 	];
 </script>
