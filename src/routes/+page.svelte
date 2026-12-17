@@ -56,18 +56,14 @@
 					Wall Art
 				</div>
 			</a>
-			<a href="/2024SriLankaOne">
-				<div class="photo-link">
-					<enhanced:img src="#lib/images/2024SriLanka/02/2024-02-06-014523.jpg" alt="spain" />
-					2024 Sri Lanka I
-				</div>
-			</a>
-			<a href="/2024SriLankaTwo">
+
+			<a href="/2025Spain">
 				<div class="photo-link">
 					<enhanced:img src="#lib/images/2024SriLanka/04/2024-04-01-150751.jpg" alt="spain" />
-					2024 Sri Lanka II
+					2025 Spain (Santander to Valencia and beyond)
 				</div>
 			</a>
+
 			<a href="/2024SpainAndPortugalOne">
 				<div class="photo-link">
 					<enhanced:img
@@ -84,6 +80,18 @@
 						alt="spain"
 					/>
 					2024 Spain and Portugal II
+				</div>
+			</a>
+			<a href="/2024SriLankaOne">
+				<div class="photo-link">
+					<enhanced:img src="#lib/images/2024SriLanka/02/2024-02-06-014523.jpg" alt="spain" />
+					2024 Sri Lanka I
+				</div>
+			</a>
+			<a href="/2024SriLankaTwo">
+				<div class="photo-link">
+					<enhanced:img src="#lib/images/2024SriLanka/04/2024-04-01-150751.jpg" alt="spain" />
+					2024 Sri Lanka II
 				</div>
 			</a>
 		</div>
