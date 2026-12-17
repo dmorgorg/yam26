@@ -59,7 +59,7 @@
 
 			<a href="/2025Spain">
 				<div class="photo-link">
-					<enhanced:img src="#lib/images/2024SriLanka/04/2024-04-01-150751.jpg" alt="spain" />
+					<enhanced:img src="#lib/images/2025Spain/05/2025-05-21-133911.jpg" alt="spain" />
 					2025 Spain (Santander to Valencia and beyond)
 				</div>
 			</a>

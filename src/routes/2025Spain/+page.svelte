@@ -174,6 +174,15 @@
 	import sp165 from '#lib/images/2025Spain/06/sheep.jpg?enhanced';
 	import sp166 from '#lib/images/2025Spain/06/shepherd.jpg?enhanced';
 	import sp167 from '#lib/images/2025Spain/06/trainTemp.jpg?enhanced';
+	import sp168 from '#lib/images/2025Spain/07/2025-07-02-180230.jpg?enhanced';
+	import sp169 from '#lib/images/2025Spain/07/2025-07-02-180833.jpg?enhanced';
+	import sp170 from '#lib/images/2025Spain/07/2025-07-02-190721.jpg?enhanced';
+	import sp171 from '#lib/images/2025Spain/07/2025-07-02-204209.jpg?enhanced';
+	import sp172 from '#lib/images/2025Spain/07/2025-07-04-133845.jpg?enhanced';
+	import sp173 from '#lib/images/2025Spain/07/2025-07-04-133920.jpg?enhanced';
+	import sp174 from '#lib/images/2025Spain/07/2025-07-04-174852.jpg?enhanced';
+	import sp175 from '#lib/images/2025Spain/07/2025-07-04-175122.jpg?enhanced';
+	import sp176 from '#lib/images/2025Spain/07/2025-07-04-175208.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -1010,6 +1019,51 @@
 			image: sp167,
 			caption: '',
 			filename: 'trainTemp.jpg'
+		},
+		{
+			image: sp168,
+			caption: '',
+			filename: '2025-07-02-180230.jpg'
+		},
+		{
+			image: sp169,
+			caption: '',
+			filename: '2025-07-02-180833.jpg'
+		},
+		{
+			image: sp170,
+			caption: '',
+			filename: '2025-07-02-190721.jpg'
+		},
+		{
+			image: sp171,
+			caption: '',
+			filename: '2025-07-02-204209.jpg'
+		},
+		{
+			image: sp172,
+			caption: '',
+			filename: '2025-07-04-133845.jpg'
+		},
+		{
+			image: sp173,
+			caption: '',
+			filename: '2025-07-04-133920.jpg'
+		},
+		{
+			image: sp174,
+			caption: '',
+			filename: '2025-07-04-174852.jpg'
+		},
+		{
+			image: sp175,
+			caption: '',
+			filename: '2025-07-04-175122.jpg'
+		},
+		{
+			image: sp176,
+			caption: '',
+			filename: '2025-07-04-175208.jpg'
 		}
 	];
 </script>
